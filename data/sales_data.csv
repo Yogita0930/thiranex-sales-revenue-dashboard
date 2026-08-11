@@ -1,0 +1,1601 @@
+Date,Product,Category,Region,Quantity,Sales,Profit
+2025-01-01,Desk Lamp,Furniture,South,3,151.79,75.33
+2025-01-01,USB-C Hub,Accessories,South,3,162.95,93.27
+2025-01-01,USB-C Hub,Accessories,East,6,316.38,188.64
+2025-01-02,Laptop Pro,Electronics,West,3,3501.6,1278.47
+2025-01-03,Monitor 24,Electronics,North,5,962.33,366.29
+2025-01-03,Standing Desk,Furniture,North,3,973.19,428.49
+2025-01-03,Laptop Pro,Electronics,West,4,4630.66,1574.04
+2025-01-03,Laptop Pro,Electronics,North,5,5196.37,1271.37
+2025-01-03,Office Chair,Furniture,West,4,728.93,283.68
+2025-01-03,Smartphone X,Electronics,East,3,2005.27,784.71
+2025-01-03,Standing Desk,Furniture,East,4,1183.14,421.2
+2025-01-04,Wireless Headphones,Electronics,South,4,397.4,175.21
+2025-01-04,USB-C Hub,Accessories,East,6,318.67,188.18
+2025-01-07,Wireless Headphones,Electronics,South,4,383.93,167.27
+2025-01-08,Standing Desk,Furniture,East,5,1584.24,711.24
+2025-01-09,Desk Lamp,Furniture,North,2,105.48,52.75
+2025-01-10,Laptop Pro,Electronics,West,6,6545.62,1800.3
+2025-01-10,Smartphone X,Electronics,South,5,3426.98,1247.65
+2025-01-10,Office Chair,Furniture,South,4,716.13,265.65
+2025-01-10,Office Chair,Furniture,West,6,1068.27,438.81
+2025-01-11,Monitor 24,Electronics,North,6,1194.16,513.76
+2025-01-11,Laptop Pro,Electronics,South,6,6245.94,1682.28
+2025-01-11,Backpack,Accessories,North,3,164.39,82.23
+2025-01-11,Office Chair,Furniture,West,4,737.24,314.0
+2025-01-11,Smartphone X,Electronics,East,7,4888.82,1932.2
+2025-01-12,Office Chair,Furniture,West,5,890.54,312.32
+2025-01-12,USB-C Hub,Accessories,South,2,97.18,51.05
+2025-01-13,Desk Lamp,Furniture,West,7,363.01,186.22
+2025-01-13,Laptop Pro,Electronics,North,8,9028.38,2444.84
+2025-01-14,Wireless Headphones,Electronics,West,6,644.56,313.91
+2025-01-14,USB-C Hub,Accessories,West,6,313.76,178.33
+2025-01-15,Office Chair,Furniture,West,6,1129.53,441.28
+2025-01-16,Office Chair,Furniture,North,7,1350.79,587.31
+2025-01-16,Desk Lamp,Furniture,East,6,317.1,163.8
+2025-01-17,Smartphone X,Electronics,South,4,2726.87,1014.18
+2025-01-17,Smartphone X,Electronics,South,6,3955.02,1448.47
+2025-01-17,Desk Lamp,Furniture,West,9,479.52,266.7
+2025-01-17,Office Chair,Furniture,East,5,898.55,358.98
+2025-01-17,Backpack,Accessories,South,10,580.36,311.46
+2025-01-17,Smartphone X,Electronics,North,7,4707.71,1784.99
+2025-01-18,Backpack,Accessories,South,2,111.74,54.01
+2025-01-18,Laptop Pro,Electronics,West,4,4368.13,1275.01
+2025-01-19,Smartphone X,Electronics,South,4,2835.75,1140.57
+2025-01-19,Standing Desk,Furniture,North,8,2361.79,988.72
+2025-01-19,Monitor 24,Electronics,North,3,612.65,254.31
+2025-01-20,Backpack,Accessories,West,2,110.6,57.44
+2025-01-20,Smartphone X,Electronics,West,4,2904.04,1178.12
+2025-01-20,Monitor 24,Electronics,South,7,1419.47,534.66
+2025-01-21,USB-C Hub,Accessories,North,8,382.64,206.31
+2025-01-21,Wireless Headphones,Electronics,South,4,405.32,177.98
+2025-01-21,Wireless Headphones,Electronics,West,3,296.47,136.25
+2025-01-21,Laptop Pro,Electronics,South,6,6927.48,2388.16
+2025-01-22,Mechanical Keyboard,Accessories,North,8,722.73,361.3
+2025-01-22,Office Chair,Furniture,East,8,1627.55,714.59
+2025-01-23,Smartphone X,Electronics,South,2,1303.07,474.71
+2025-01-23,Smartphone X,Electronics,West,3,2003.51,768.59
+2025-01-24,Wireless Headphones,Electronics,South,5,495.95,208.57
+2025-01-24,Wireless Headphones,Electronics,North,8,813.4,391.54
+2025-01-24,Laptop Pro,Electronics,East,4,4305.24,1055.52
+2025-01-25,Mechanical Keyboard,Accessories,East,7,607.94,280.03
+2025-01-25,Mechanical Keyboard,Accessories,West,5,439.54,222.75
+2025-01-25,Wireless Headphones,Electronics,West,4,399.91,188.58
+2025-01-26,Laptop Pro,Electronics,South,6,6973.54,2553.41
+2025-01-27,Desk Lamp,Furniture,South,6,306.72,164.1
+2025-01-28,Backpack,Accessories,South,3,185.68,97.28
+2025-01-28,Wireless Headphones,Electronics,West,2,208.72,95.38
+2025-01-28,Standing Desk,Furniture,West,3,865.75,357.91
+2025-01-29,Smartphone X,Electronics,South,6,4349.23,1881.49
+2025-01-29,Office Chair,Furniture,East,4,798.19,334.98
+2025-01-29,Wireless Headphones,Electronics,North,3,307.3,148.88
+2025-01-29,Backpack,Accessories,East,3,166.54,83.37
+2025-01-29,Standing Desk,Furniture,North,4,1218.34,525.75
+2025-01-30,Wireless Headphones,Electronics,North,6,619.58,285.05
+2025-01-30,Laptop Pro,Electronics,North,7,7286.59,1690.43
+2025-01-31,Office Chair,Furniture,East,4,720.11,294.23
+2025-01-31,USB-C Hub,Accessories,West,4,195.25,107.76
+2025-02-01,Smartphone X,Electronics,South,7,4820.17,2024.82
+2025-02-01,Backpack,Accessories,South,2,115.66,62.88
+2025-02-01,Desk Lamp,Furniture,East,5,264.7,144.4
+2025-02-02,Standing Desk,Furniture,North,7,2317.89,1113.66
+2025-02-02,Desk Lamp,Furniture,West,6,310.44,153.36
+2025-02-02,Office Chair,Furniture,North,3,609.16,274.67
+2025-02-02,Standing Desk,Furniture,South,4,1273.11,553.61
+2025-02-02,Desk Lamp,Furniture,North,4,231.51,133.15
+2025-02-03,Office Chair,Furniture,North,2,415.4,188.96
+2025-02-03,Smartphone X,Electronics,North,6,4249.4,1679.81
+2025-02-03,USB-C Hub,Accessories,South,7,392.97,239.33
+2025-02-03,Office Chair,Furniture,East,3,596.8,267.22
+2025-02-03,Office Chair,Furniture,South,9,1736.87,795.72
+2025-02-04,USB-C Hub,Accessories,West,1,52.93,31.14
+2025-02-04,Backpack,Accessories,North,4,248.27,137.58
+2025-02-06,Office Chair,Furniture,South,8,1506.73,597.05
+2025-02-06,USB-C Hub,Accessories,North,5,277.58,168.94
+2025-02-06,Desk Lamp,Furniture,East,5,263.4,143.42
+2025-02-07,Office Chair,Furniture,West,3,573.76,239.01
+2025-02-07,Backpack,Accessories,South,3,187.54,106.35
+2025-02-08,Desk Lamp,Furniture,East,3,156.38,81.56
+2025-02-09,Standing Desk,Furniture,South,8,2573.06,1163.51
+2025-02-10,Laptop Pro,Electronics,North,8,9512.54,3279.22
+2025-02-10,Smartphone X,Electronics,East,4,2691.76,1039.1
+2025-02-10,Wireless Headphones,Electronics,West,8,896.87,435.29
+2025-02-11,Wireless Headphones,Electronics,North,5,543.31,253.8
+2025-02-12,Desk Lamp,Furniture,South,5,256.91,125.79
+2025-02-13,Laptop Pro,Electronics,East,6,6777.15,2334.09
+2025-02-14,Office Chair,Furniture,North,7,1401.89,658.1
+2025-02-14,Smartphone X,Electronics,North,7,4927.47,1812.89
+2025-02-14,Mechanical Keyboard,Accessories,West,5,480.28,248.88
+2025-02-15,Monitor 24,Electronics,South,7,1398.49,601.14
+2025-02-15,Desk Lamp,Furniture,South,10,588.8,352.85
+2025-02-15,Backpack,Accessories,South,4,245.24,139.78
+2025-02-15,Desk Lamp,Furniture,South,4,227.6,130.05
+2025-02-15,Office Chair,Furniture,South,8,1589.19,675.78
+2025-02-16,Standing Desk,Furniture,South,5,1600.7,751.89
+2025-02-16,Desk Lamp,Furniture,North,4,229.8,133.8
+2025-02-16,Monitor 24,Electronics,East,7,1512.85,720.66
+2025-02-16,Desk Lamp,Furniture,West,3,157.56,82.0
+2025-02-16,Backpack,Accessories,North,3,193.22,107.68
+2025-02-16,Backpack,Accessories,East,4,250.65,134.92
+2025-02-17,Monitor 24,Electronics,South,6,1277.36,519.35
+2025-02-17,USB-C Hub,Accessories,South,3,166.16,102.79
+2025-02-18,Standing Desk,Furniture,South,8,2643.5,1159.51
+2025-02-18,Standing Desk,Furniture,North,11,3648.72,1558.99
+2025-02-18,USB-C Hub,Accessories,North,4,204.63,121.59
+2025-02-18,Standing Desk,Furniture,North,6,2011.24,875.74
+2025-02-18,Backpack,Accessories,South,6,348.73,181.01
+2025-02-18,Smartphone X,Electronics,North,7,4761.34,1838.84
+2025-02-19,USB-C Hub,Accessories,West,2,101.29,56.82
+2025-02-19,Mechanical Keyboard,Accessories,East,5,473.16,251.53
+2025-02-19,Wireless Headphones,Electronics,West,6,590.12,254.72
+2025-02-19,Wireless Headphones,Electronics,East,4,402.01,185.77
+2025-02-20,Wireless Headphones,Electronics,South,5,540.89,276.78
+2025-02-20,Mechanical Keyboard,Accessories,North,6,567.13,300.06
+2025-02-21,Desk Lamp,Furniture,West,3,154.11,77.04
+2025-02-22,Wireless Headphones,Electronics,West,9,911.11,407.61
+2025-02-22,Desk Lamp,Furniture,West,1,53.5,29.01
+2025-02-22,Mechanical Keyboard,Accessories,West,8,802.97,457.64
+2025-02-23,Monitor 24,Electronics,North,6,1225.42,541.73
+2025-02-23,Monitor 24,Electronics,West,7,1547.64,689.42
+2025-02-23,Wireless Headphones,Electronics,East,5,556.94,281.72
+2025-02-23,Monitor 24,Electronics,North,2,402.17,153.35
+2025-02-23,Desk Lamp,Furniture,South,8,451.37,243.46
+2025-02-23,Office Chair,Furniture,South,6,1131.32,436.17
+2025-02-24,Mechanical Keyboard,Accessories,East,8,776.39,402.55
+2025-02-24,Smartphone X,Electronics,East,5,3715.38,1651.99
+2025-02-25,Backpack,Accessories,North,8,510.04,287.04
+2025-02-26,Desk Lamp,Furniture,North,7,390.29,224.98
+2025-02-27,Backpack,Accessories,South,4,243.85,132.49
+2025-02-27,Office Chair,Furniture,South,4,787.41,355.19
+2025-02-28,Backpack,Accessories,South,3,186.82,98.45
+2025-02-28,Mechanical Keyboard,Accessories,East,5,494.02,273.82
+2025-02-28,Office Chair,Furniture,East,4,780.98,355.96
+2025-02-28,Wireless Headphones,Electronics,East,6,616.4,297.38
+2025-03-01,Monitor 24,Electronics,East,5,1012.53,426.67
+2025-03-01,Laptop Pro,Electronics,West,9,9943.66,3116.71
+2025-03-02,Wireless Headphones,Electronics,West,3,303.25,132.77
+2025-03-02,Monitor 24,Electronics,East,7,1591.14,715.92
+2025-03-02,Monitor 24,Electronics,West,9,1945.95,892.42
+2025-03-04,Office Chair,Furniture,South,7,1495.09,687.76
+2025-03-04,Wireless Headphones,Electronics,East,5,555.58,293.6
+2025-03-04,Mechanical Keyboard,Accessories,West,8,750.51,398.48
+2025-03-04,Backpack,Accessories,South,3,196.06,116.42
+2025-03-05,USB-C Hub,Accessories,South,4,203.0,113.36
+2025-03-05,Wireless Headphones,Electronics,South,2,214.7,109.01
+2025-03-05,Standing Desk,Furniture,West,4,1358.71,607.9
+2025-03-06,Laptop Pro,Electronics,West,5,5638.5,1826.3
+2025-03-07,Laptop Pro,Electronics,North,3,3360.99,1135.12
+2025-03-07,Wireless Headphones,Electronics,North,5,521.39,253.77
+2025-03-07,Mechanical Keyboard,Accessories,East,4,360.8,180.71
+2025-03-08,Monitor 24,Electronics,East,3,610.96,262.37
+2025-03-08,Smartphone X,Electronics,West,4,3082.59,1345.88
+2025-03-08,Smartphone X,Electronics,East,4,3035.94,1436.29
+2025-03-08,Monitor 24,Electronics,South,3,670.23,323.54
+2025-03-08,USB-C Hub,Accessories,North,4,224.62,139.07
+2025-03-09,Smartphone X,Electronics,South,8,5867.12,2366.91
+2025-03-09,Backpack,Accessories,South,4,237.16,118.95
+2025-03-09,Desk Lamp,Furniture,South,2,106.02,57.72
+2025-03-09,Laptop Pro,Electronics,North,4,4567.93,1546.07
+2025-03-09,Wireless Headphones,Electronics,South,3,317.16,145.72
+2025-03-09,Desk Lamp,Furniture,South,4,232.64,136.22
+2025-03-09,Office Chair,Furniture,South,5,938.55,367.07
+2025-03-09,Laptop Pro,Electronics,West,7,7840.07,2458.05
+2025-03-09,Laptop Pro,Electronics,North,6,6697.96,1906.71
+2025-03-09,Backpack,Accessories,South,4,252.41,142.56
+2025-03-09,Backpack,Accessories,North,1,64.72,36.31
+2025-03-09,Backpack,Accessories,West,5,311.21,170.23
+2025-03-11,Mechanical Keyboard,Accessories,North,5,482.62,246.04
+2025-03-11,Monitor 24,Electronics,East,5,1066.85,494.39
+2025-03-11,Office Chair,Furniture,West,5,1078.15,536.12
+2025-03-11,USB-C Hub,Accessories,East,10,555.02,322.94
+2025-03-12,Desk Lamp,Furniture,North,4,222.27,121.2
+2025-03-12,Monitor 24,Electronics,West,3,599.84,223.04
+2025-03-12,Mechanical Keyboard,Accessories,West,5,503.18,274.32
+2025-03-12,USB-C Hub,Accessories,East,9,457.9,269.7
+2025-03-13,Desk Lamp,Furniture,East,4,233.36,127.86
+2025-03-13,Mechanical Keyboard,Accessories,East,4,403.59,225.81
+2025-03-13,Backpack,Accessories,East,3,177.67,97.8
+2025-03-14,Laptop Pro,Electronics,West,5,5688.85,1999.17
+2025-03-14,Backpack,Accessories,North,7,453.47,260.72
+2025-03-14,Office Chair,Furniture,North,4,845.02,413.98
+2025-03-14,Backpack,Accessories,East,4,238.85,130.58
+2025-03-15,USB-C Hub,Accessories,South,4,224.97,136.48
+2025-03-16,Wireless Headphones,Electronics,North,3,326.6,163.61
+2025-03-16,USB-C Hub,Accessories,East,4,227.66,135.48
+2025-03-17,Laptop Pro,Electronics,North,1,1207.69,451.3
+2025-03-18,USB-C Hub,Accessories,North,3,171.49,106.19
+2025-03-18,Monitor 24,Electronics,West,2,422.5,191.55
+2025-03-19,Wireless Headphones,Electronics,East,3,330.41,171.35
+2025-03-19,USB-C Hub,Accessories,East,4,204.15,113.01
+2025-03-19,Monitor 24,Electronics,East,6,1342.4,634.09
+2025-03-20,USB-C Hub,Accessories,West,6,343.29,212.84
+2025-03-20,USB-C Hub,Accessories,North,2,100.8,56.32
+2025-03-22,Wireless Headphones,Electronics,West,9,902.88,388.28
+2025-03-22,Standing Desk,Furniture,West,8,2573.45,1111.68
+2025-03-23,Office Chair,Furniture,South,7,1483.14,671.67
+2025-03-24,Laptop Pro,Electronics,East,2,2303.6,812.03
+2025-03-24,Laptop Pro,Electronics,East,5,6287.37,2217.21
+2025-03-24,Smartphone X,Electronics,East,2,1376.63,524.52
+2025-03-25,Desk Lamp,Furniture,West,4,213.71,115.1
+2025-03-26,Monitor 24,Electronics,North,6,1320.66,574.01
+2025-03-26,Backpack,Accessories,North,7,427.44,242.96
+2025-03-27,USB-C Hub,Accessories,South,2,106.94,64.41
+2025-03-27,Monitor 24,Electronics,South,8,1756.7,741.79
+2025-03-27,Wireless Headphones,Electronics,North,4,410.6,196.06
+2025-03-28,Backpack,Accessories,East,2,126.88,73.81
+2025-03-28,Office Chair,Furniture,West,7,1480.45,697.79
+2025-03-28,Desk Lamp,Furniture,West,7,409.17,241.09
+2025-03-28,USB-C Hub,Accessories,North,3,161.92,98.85
+2025-03-28,Backpack,Accessories,West,2,115.52,61.94
+2025-03-29,Monitor 24,Electronics,East,8,1807.93,900.16
+2025-03-29,USB-C Hub,Accessories,East,3,167.65,101.25
+2025-03-29,Smartphone X,Electronics,South,4,3109.85,1505.37
+2025-03-30,Office Chair,Furniture,East,5,957.01,421.29
+2025-03-30,Backpack,Accessories,East,5,326.36,192.04
+2025-03-30,Office Chair,Furniture,West,6,1282.2,648.9
+2025-03-30,Standing Desk,Furniture,West,4,1246.87,492.78
+2025-03-30,Smartphone X,Electronics,North,6,4434.53,1887.26
+2025-03-30,Wireless Headphones,Electronics,North,5,495.07,208.98
+2025-03-31,Smartphone X,Electronics,West,4,3096.65,1513.42
+2025-03-31,Desk Lamp,Furniture,East,3,158.96,79.7
+2025-03-31,Wireless Headphones,Electronics,East,4,430.58,217.03
+2025-03-31,Smartphone X,Electronics,North,7,5272.07,2415.87
+2025-03-31,USB-C Hub,Accessories,West,4,204.52,119.89
+2025-03-31,Laptop Pro,Electronics,West,8,9928.98,3943.06
+2025-04-01,Standing Desk,Furniture,East,5,1513.1,577.52
+2025-04-01,Wireless Headphones,Electronics,North,5,536.65,263.08
+2025-04-01,Wireless Headphones,Electronics,South,5,555.48,277.88
+2025-04-01,Monitor 24,Electronics,North,4,784.42,313.05
+2025-04-02,Office Chair,Furniture,South,4,782.59,316.26
+2025-04-02,Smartphone X,Electronics,East,9,6384.17,2772.31
+2025-04-04,Smartphone X,Electronics,West,5,3551.09,1551.94
+2025-04-04,Monitor 24,Electronics,North,3,634.21,273.68
+2025-04-04,Standing Desk,Furniture,East,5,1527.3,587.41
+2025-04-04,Smartphone X,Electronics,East,3,2144.74,954.45
+2025-04-04,Monitor 24,Electronics,East,4,827.85,340.04
+2025-04-06,Monitor 24,Electronics,North,4,803.52,319.28
+2025-04-06,Office Chair,Furniture,South,2,397.95,177.76
+2025-04-07,Office Chair,Furniture,North,5,988.48,415.75
+2025-04-08,Mechanical Keyboard,Accessories,South,4,360.85,172.89
+2025-04-08,Backpack,Accessories,North,4,258.08,147.24
+2025-04-08,Desk Lamp,Furniture,East,5,287.42,169.42
+2025-04-08,Office Chair,Furniture,South,2,382.96,168.93
+2025-04-08,Laptop Pro,Electronics,North,3,3662.56,1231.86
+2025-04-09,Monitor 24,Electronics,East,4,868.18,365.67
+2025-04-09,Smartphone X,Electronics,East,5,3780.64,1664.12
+2025-04-10,Wireless Headphones,Electronics,South,4,447.38,219.96
+2025-04-10,Backpack,Accessories,North,8,496.0,282.2
+2025-04-12,Monitor 24,Electronics,North,3,614.84,241.7
+2025-04-13,Smartphone X,Electronics,East,8,5340.43,1781.5
+2025-04-13,Desk Lamp,Furniture,South,7,361.23,175.92
+2025-04-13,Smartphone X,Electronics,North,6,4428.82,1824.77
+2025-04-13,Monitor 24,Electronics,South,5,1051.19,439.61
+2025-04-14,Standing Desk,Furniture,South,9,2849.98,1308.32
+2025-04-14,Office Chair,Furniture,West,6,1179.17,514.53
+2025-04-15,Backpack,Accessories,North,2,128.55,75.85
+2025-04-16,Standing Desk,Furniture,West,2,640.61,278.65
+2025-04-16,Smartphone X,Electronics,North,8,5887.48,2345.84
+2025-04-16,Smartphone X,Electronics,West,4,3003.82,1389.07
+2025-04-17,Standing Desk,Furniture,West,3,952.06,383.17
+2025-04-17,Backpack,Accessories,North,12,700.49,353.34
+2025-04-17,Office Chair,Furniture,North,7,1462.43,684.18
+2025-04-17,Laptop Pro,Electronics,North,4,4546.09,1592.6
+2025-04-18,Wireless Headphones,Electronics,East,6,621.95,289.1
+2025-04-18,Mechanical Keyboard,Accessories,North,2,181.04,86.57
+2025-04-18,Standing Desk,Furniture,South,4,1271.59,512.71
+2025-04-19,Backpack,Accessories,South,4,253.1,135.35
+2025-04-19,Monitor 24,Electronics,South,6,1201.24,493.54
+2025-04-20,Backpack,Accessories,East,4,259.46,149.79
+2025-04-20,Laptop Pro,Electronics,East,4,4489.22,1381.07
+2025-04-21,Mechanical Keyboard,Accessories,North,5,437.25,216.72
+2025-04-21,Office Chair,Furniture,North,6,1258.5,619.48
+2025-04-21,Smartphone X,Electronics,South,6,4567.61,2154.86
+2025-04-21,Monitor 24,Electronics,West,9,1827.76,744.21
+2025-04-21,Office Chair,Furniture,East,6,1240.13,585.44
+2025-04-21,Backpack,Accessories,West,6,340.52,174.56
+2025-04-21,Mechanical Keyboard,Accessories,West,3,270.36,128.79
+2025-04-22,USB-C Hub,Accessories,West,6,308.82,170.28
+2025-04-22,Standing Desk,Furniture,North,4,1283.88,537.15
+2025-04-22,Mechanical Keyboard,Accessories,North,6,524.05,251.64
+2025-04-22,Smartphone X,Electronics,West,3,2013.27,688.16
+2025-04-22,Standing Desk,Furniture,West,8,2433.94,908.05
+2025-04-23,USB-C Hub,Accessories,North,4,218.19,126.48
+2025-04-23,Standing Desk,Furniture,West,6,1868.43,835.41
+2025-04-25,Mechanical Keyboard,Accessories,South,7,648.48,329.63
+2025-04-25,Laptop Pro,Electronics,East,11,13278.71,4385.21
+2025-04-25,Office Chair,Furniture,North,3,579.48,264.99
+2025-04-25,Backpack,Accessories,North,4,231.44,115.55
+2025-04-26,USB-C Hub,Accessories,East,7,395.49,234.76
+2025-04-26,Mechanical Keyboard,Accessories,South,3,280.67,145.77
+2025-04-29,Mechanical Keyboard,Accessories,West,5,468.98,250.36
+2025-04-29,Office Chair,Furniture,South,6,1207.46,552.51
+2025-04-30,Desk Lamp,Furniture,West,5,280.31,151.51
+2025-04-30,Laptop Pro,Electronics,North,5,5763.36,1795.56
+2025-04-30,Wireless Headphones,Electronics,North,5,550.49,271.86
+2025-04-30,USB-C Hub,Accessories,West,6,304.08,165.24
+2025-05-02,Standing Desk,Furniture,South,6,1973.43,929.07
+2025-05-02,Office Chair,Furniture,North,3,580.56,232.84
+2025-05-02,Mechanical Keyboard,Accessories,North,5,434.94,219.11
+2025-05-03,Monitor 24,Electronics,North,3,562.49,187.15
+2025-05-03,Wireless Headphones,Electronics,North,9,895.28,376.35
+2025-05-03,Laptop Pro,Electronics,North,10,10450.21,2317.83
+2025-05-03,Laptop Pro,Electronics,East,2,2229.36,692.41
+2025-05-03,Monitor 24,Electronics,North,6,1259.47,546.68
+2025-05-03,Office Chair,Furniture,South,3,593.48,244.86
+2025-05-03,Office Chair,Furniture,North,6,1138.87,488.93
+2025-05-04,Smartphone X,Electronics,North,3,2150.03,865.1
+2025-05-04,Wireless Headphones,Electronics,South,9,949.11,454.46
+2025-05-05,Backpack,Accessories,North,5,281.25,133.67
+2025-05-05,Backpack,Accessories,South,4,217.18,106.92
+2025-05-06,Smartphone X,Electronics,East,5,3633.72,1608.14
+2025-05-06,Backpack,Accessories,East,5,287.81,153.16
+2025-05-06,Laptop Pro,Electronics,West,7,7359.19,2120.74
+2025-05-06,Smartphone X,Electronics,South,2,1474.01,596.77
+2025-05-07,Mechanical Keyboard,Accessories,East,6,514.74,256.63
+2025-05-07,Standing Desk,Furniture,West,8,2521.05,1154.12
+2025-05-07,Office Chair,Furniture,West,4,721.43,259.43
+2025-05-08,Standing Desk,Furniture,North,7,2044.61,738.54
+2025-05-08,Desk Lamp,Furniture,South,10,556.4,292.77
+2025-05-09,USB-C Hub,Accessories,West,7,357.23,203.93
+2025-05-12,Backpack,Accessories,East,7,435.48,248.93
+2025-05-12,Desk Lamp,Furniture,South,14,778.47,431.35
+2025-05-12,Wireless Headphones,Electronics,North,6,603.18,287.06
+2025-05-12,Mechanical Keyboard,Accessories,West,6,548.43,262.72
+2025-05-13,Smartphone X,Electronics,North,5,3613.16,1591.12
+2025-05-14,Laptop Pro,Electronics,North,6,6489.26,2046.15
+2025-05-14,Standing Desk,Furniture,West,5,1437.46,531.54
+2025-05-14,Monitor 24,Electronics,West,2,417.66,183.18
+2025-05-14,Mechanical Keyboard,Accessories,South,4,341.14,168.43
+2025-05-14,Desk Lamp,Furniture,South,2,102.91,52.97
+2025-05-15,Mechanical Keyboard,Accessories,North,5,477.36,264.29
+2025-05-16,Backpack,Accessories,North,5,287.18,146.23
+2025-05-17,Monitor 24,Electronics,North,5,1014.42,433.16
+2025-05-17,Laptop Pro,Electronics,South,7,7907.36,2532.93
+2025-05-17,Desk Lamp,Furniture,West,10,533.42,294.7
+2025-05-17,Wireless Headphones,Electronics,South,4,428.51,200.35
+2025-05-17,Mechanical Keyboard,Accessories,East,7,609.76,291.65
+2025-05-18,USB-C Hub,Accessories,North,3,144.0,74.26
+2025-05-18,Mechanical Keyboard,Accessories,West,10,865.26,440.17
+2025-05-18,USB-C Hub,Accessories,South,12,637.19,387.33
+2025-05-20,Wireless Headphones,Electronics,South,9,876.99,353.15
+2025-05-20,Office Chair,Furniture,North,5,974.42,394.37
+2025-05-21,Desk Lamp,Furniture,West,4,207.1,102.96
+2025-05-21,Smartphone X,Electronics,East,2,1315.55,508.28
+2025-05-21,Smartphone X,Electronics,South,7,5114.66,2110.48
+2025-05-21,Mechanical Keyboard,Accessories,West,3,257.04,124.34
+2025-05-22,USB-C Hub,Accessories,East,9,434.7,241.35
+2025-05-22,Desk Lamp,Furniture,East,3,156.59,84.29
+2025-05-22,USB-C Hub,Accessories,North,6,314.28,187.1
+2025-05-22,Backpack,Accessories,East,6,367.03,197.54
+2025-05-23,Desk Lamp,Furniture,West,7,362.89,198.27
+2025-05-23,Mechanical Keyboard,Accessories,East,8,696.03,329.16
+2025-05-23,Standing Desk,Furniture,East,7,2129.94,894.59
+2025-05-25,Smartphone X,Electronics,West,3,2046.81,765.48
+2025-05-25,Backpack,Accessories,South,5,299.63,167.59
+2025-05-26,Smartphone X,Electronics,North,4,2744.87,1094.47
+2025-05-26,Smartphone X,Electronics,East,5,3388.79,1249.51
+2025-05-26,Monitor 24,Electronics,North,8,1557.39,644.98
+2025-05-27,Standing Desk,Furniture,East,5,1462.22,598.77
+2025-05-27,Backpack,Accessories,East,5,278.43,145.11
+2025-05-28,Monitor 24,Electronics,West,4,784.99,296.76
+2025-05-29,Standing Desk,Furniture,South,4,1309.98,628.55
+2025-05-30,Laptop Pro,Electronics,East,4,4242.74,1260.31
+2025-05-30,Monitor 24,Electronics,North,4,756.76,282.33
+2025-05-30,Standing Desk,Furniture,East,5,1631.97,774.28
+2025-05-31,Laptop Pro,Electronics,South,6,6550.66,1744.66
+2025-05-31,USB-C Hub,Accessories,South,3,147.97,83.6
+2025-05-31,Mechanical Keyboard,Accessories,South,3,263.46,133.45
+2025-06-01,Laptop Pro,Electronics,West,2,2076.01,520.85
+2025-06-01,Wireless Headphones,Electronics,East,7,622.53,253.5
+2025-06-01,USB-C Hub,Accessories,North,2,91.44,46.52
+2025-06-02,Smartphone X,Electronics,South,5,3113.4,936.76
+2025-06-02,Desk Lamp,Furniture,West,6,315.49,164.0
+2025-06-02,USB-C Hub,Accessories,East,3,143.75,79.62
+2025-06-02,Desk Lamp,Furniture,East,2,95.24,42.83
+2025-06-03,Desk Lamp,Furniture,North,7,348.67,164.22
+2025-06-03,Smartphone X,Electronics,South,5,3370.91,1197.32
+2025-06-03,Office Chair,Furniture,South,3,513.72,178.48
+2025-06-03,Standing Desk,Furniture,North,6,1672.51,650.41
+2025-06-03,Backpack,Accessories,North,5,283.09,141.88
+2025-06-04,Office Chair,Furniture,West,3,540.97,210.16
+2025-06-04,Mechanical Keyboard,Accessories,South,8,690.12,348.85
+2025-06-04,USB-C Hub,Accessories,South,5,237.79,133.21
+2025-06-04,Laptop Pro,Electronics,West,3,3243.27,1009.42
+2025-06-05,Smartphone X,Electronics,South,2,1386.21,530.74
+2025-06-05,Office Chair,Furniture,East,3,504.99,188.54
+2025-06-05,Backpack,Accessories,South,6,316.42,146.69
+2025-06-05,Laptop Pro,Electronics,East,5,4927.51,949.95
+2025-06-05,Standing Desk,Furniture,South,3,864.22,302.01
+2025-06-05,Mechanical Keyboard,Accessories,North,4,360.44,183.38
+2025-06-05,Office Chair,Furniture,East,2,370.68,149.0
+2025-06-06,Wireless Headphones,Electronics,East,6,606.27,263.98
+2025-06-06,Wireless Headphones,Electronics,West,6,541.11,199.6
+2025-06-07,Backpack,Accessories,East,6,321.32,156.84
+2025-06-07,Mechanical Keyboard,Accessories,West,4,334.25,161.02
+2025-06-08,Wireless Headphones,Electronics,East,4,365.29,137.76
+2025-06-08,Mechanical Keyboard,Accessories,South,6,492.52,215.68
+2025-06-10,Laptop Pro,Electronics,South,6,6016.11,1560.22
+2025-06-10,Office Chair,Furniture,West,3,551.47,216.43
+2025-06-10,Smartphone X,Electronics,South,5,3310.32,1320.46
+2025-06-10,Laptop Pro,Electronics,West,2,2086.8,523.79
+2025-06-10,Wireless Headphones,Electronics,West,5,497.8,217.66
+2025-06-10,Monitor 24,Electronics,North,8,1565.61,596.19
+2025-06-10,Monitor 24,Electronics,North,3,603.35,247.37
+2025-06-11,Wireless Headphones,Electronics,East,4,355.86,123.09
+2025-06-11,Mechanical Keyboard,Accessories,South,4,344.39,158.85
+2025-06-11,Office Chair,Furniture,North,8,1396.82,533.91
+2025-06-11,USB-C Hub,Accessories,East,5,250.11,144.56
+2025-06-12,Wireless Headphones,Electronics,West,5,492.0,222.12
+2025-06-12,Wireless Headphones,Electronics,South,5,480.07,200.34
+2025-06-12,Standing Desk,Furniture,South,4,1202.78,443.76
+2025-06-13,Monitor 24,Electronics,East,4,808.79,329.81
+2025-06-13,Office Chair,Furniture,South,8,1403.13,506.87
+2025-06-14,Wireless Headphones,Electronics,East,5,441.94,169.32
+2025-06-14,Monitor 24,Electronics,North,2,375.7,122.27
+2025-06-14,USB-C Hub,Accessories,South,6,300.82,164.92
+2025-06-14,Smartphone X,Electronics,North,6,3666.4,1004.58
+2025-06-15,Smartphone X,Electronics,North,6,4167.19,1535.6
+2025-06-15,Office Chair,Furniture,South,6,1076.55,417.0
+2025-06-15,Backpack,Accessories,West,6,335.68,160.63
+2025-06-16,Backpack,Accessories,East,3,160.57,72.52
+2025-06-16,USB-C Hub,Accessories,South,6,284.53,155.9
+2025-06-16,Backpack,Accessories,South,4,228.73,113.96
+2025-06-16,Monitor 24,Electronics,East,6,1192.16,435.22
+2025-06-17,Office Chair,Furniture,North,6,1087.73,397.14
+2025-06-17,Smartphone X,Electronics,East,3,1998.57,694.63
+2025-06-17,USB-C Hub,Accessories,South,2,92.95,51.27
+2025-06-17,Desk Lamp,Furniture,South,5,249.22,118.6
+2025-06-17,Monitor 24,Electronics,East,5,967.59,331.68
+2025-06-18,USB-C Hub,Accessories,North,4,197.82,108.49
+2025-06-18,Wireless Headphones,Electronics,South,4,393.49,163.43
+2025-06-18,Backpack,Accessories,North,8,453.26,218.77
+2025-06-19,Standing Desk,Furniture,East,4,1157.68,471.25
+2025-06-20,Desk Lamp,Furniture,South,12,602.27,296.77
+2025-06-20,Desk Lamp,Furniture,South,5,251.85,120.31
+2025-06-21,Desk Lamp,Furniture,North,4,207.52,109.07
+2025-06-21,Office Chair,Furniture,North,8,1414.98,491.25
+2025-06-21,Laptop Pro,Electronics,North,7,7056.92,1540.72
+2025-06-21,Monitor 24,Electronics,South,6,1201.43,512.67
+2025-06-21,Desk Lamp,Furniture,West,3,157.69,80.86
+2025-06-22,Office Chair,Furniture,East,6,1053.02,364.96
+2025-06-23,Monitor 24,Electronics,North,6,1206.08,450.59
+2025-06-23,Desk Lamp,Furniture,East,6,292.7,147.47
+2025-06-23,Smartphone X,Electronics,South,4,2681.99,1068.22
+2025-06-23,USB-C Hub,Accessories,South,7,336.14,175.56
+2025-06-24,Backpack,Accessories,West,3,167.72,81.92
+2025-06-24,Backpack,Accessories,South,4,217.25,100.67
+2025-06-25,Smartphone X,Electronics,West,8,5421.23,2130.55
+2025-06-25,Standing Desk,Furniture,North,4,1134.04,426.88
+2025-06-26,Backpack,Accessories,East,5,275.58,138.19
+2025-06-26,Wireless Headphones,Electronics,South,2,184.02,70.69
+2025-06-26,Backpack,Accessories,East,4,220.07,101.74
+2025-06-26,Standing Desk,Furniture,East,7,2058.51,839.2
+2025-06-26,Mechanical Keyboard,Accessories,East,5,418.82,190.42
+2025-06-26,Backpack,Accessories,North,5,262.24,123.92
+2025-06-26,Standing Desk,Furniture,East,9,2748.51,1207.03
+2025-06-26,Office Chair,Furniture,West,6,1037.02,393.14
+2025-06-27,Mechanical Keyboard,Accessories,West,1,85.83,40.11
+2025-06-27,USB-C Hub,Accessories,North,7,359.27,202.04
+2025-06-27,Backpack,Accessories,South,3,163.64,81.99
+2025-06-28,Wireless Headphones,Electronics,South,5,478.04,199.18
+2025-06-28,USB-C Hub,Accessories,West,5,223.49,119.47
+2025-06-28,Mechanical Keyboard,Accessories,West,4,330.11,153.63
+2025-06-28,Office Chair,Furniture,North,3,531.88,214.03
+2025-06-28,Wireless Headphones,Electronics,South,6,557.6,219.01
+2025-06-29,USB-C Hub,Accessories,South,9,405.62,214.51
+2025-06-29,Standing Desk,Furniture,East,2,584.76,234.16
+2025-06-29,Backpack,Accessories,South,7,366.72,174.06
+2025-06-29,Smartphone X,Electronics,North,7,4401.82,1605.29
+2025-06-29,Mechanical Keyboard,Accessories,West,6,505.79,223.07
+2025-06-29,Standing Desk,Furniture,North,3,927.75,407.32
+2025-06-30,Office Chair,Furniture,East,4,674.78,229.44
+2025-06-30,Backpack,Accessories,North,8,426.96,198.06
+2025-06-30,Desk Lamp,Furniture,South,3,146.65,69.94
+2025-07-01,Office Chair,Furniture,West,4,673.08,221.91
+2025-07-01,Smartphone X,Electronics,South,6,3779.62,1180.68
+2025-07-02,Office Chair,Furniture,West,7,1219.55,428.5
+2025-07-02,Laptop Pro,Electronics,South,6,5593.28,911.6
+2025-07-02,Office Chair,Furniture,East,8,1444.17,533.91
+2025-07-02,Smartphone X,Electronics,East,3,1900.96,662.04
+2025-07-03,Laptop Pro,Electronics,East,4,3855.0,895.91
+2025-07-03,Laptop Pro,Electronics,West,4,4030.03,731.77
+2025-07-03,Office Chair,Furniture,North,4,692.24,272.37
+2025-07-03,Standing Desk,Furniture,East,5,1371.19,490.59
+2025-07-04,USB-C Hub,Accessories,West,5,232.39,121.59
+2025-07-04,Wireless Headphones,Electronics,South,3,259.89,100.53
+2025-07-04,Office Chair,Furniture,South,4,686.22,222.29
+2025-07-05,Mechanical Keyboard,Accessories,East,7,559.59,251.47
+2025-07-05,Backpack,Accessories,West,5,242.04,101.37
+2025-07-05,Backpack,Accessories,East,3,146.86,63.21
+2025-07-06,Desk Lamp,Furniture,East,5,247.08,125.87
+2025-07-06,Mechanical Keyboard,Accessories,West,5,398.39,159.95
+2025-07-06,Wireless Headphones,Electronics,East,7,642.51,267.68
+2025-07-06,Wireless Headphones,Electronics,South,3,270.47,111.35
+2025-07-06,Mechanical Keyboard,Accessories,South,7,558.44,255.61
+2025-07-07,Smartphone X,Electronics,South,9,5546.59,1666.9
+2025-07-07,Monitor 24,Electronics,West,5,939.98,354.71
+2025-07-08,Laptop Pro,Electronics,North,5,4741.17,669.17
+2025-07-08,Mechanical Keyboard,Accessories,East,2,168.7,78.22
+2025-07-08,Backpack,Accessories,East,4,198.92,83.52
+2025-07-08,Smartphone X,Electronics,West,7,4500.94,1556.49
+2025-07-10,Wireless Headphones,Electronics,North,10,934.81,384.99
+2025-07-10,Desk Lamp,Furniture,North,2,100.45,53.0
+2025-07-10,USB-C Hub,Accessories,West,5,220.57,108.03
+2025-07-11,USB-C Hub,Accessories,South,1,44.82,22.47
+2025-07-11,Standing Desk,Furniture,West,1,262.52,89.15
+2025-07-11,USB-C Hub,Accessories,North,5,226.51,117.0
+2025-07-12,Mechanical Keyboard,Accessories,South,5,419.67,202.05
+2025-07-13,Wireless Headphones,Electronics,North,4,348.15,132.91
+2025-07-13,Office Chair,Furniture,West,6,1070.68,379.65
+2025-07-13,Backpack,Accessories,East,5,264.27,116.32
+2025-07-14,Monitor 24,Electronics,North,5,901.14,297.67
+2025-07-14,Standing Desk,Furniture,North,5,1345.92,442.0
+2025-07-14,Smartphone X,Electronics,East,3,1919.83,724.15
+2025-07-14,Office Chair,Furniture,South,4,658.21,236.31
+2025-07-14,USB-C Hub,Accessories,East,5,226.01,121.5
+2025-07-14,Wireless Headphones,Electronics,East,8,692.73,256.74
+2025-07-15,Office Chair,Furniture,South,9,1518.33,557.16
+2025-07-15,Standing Desk,Furniture,North,8,2150.66,741.08
+2025-07-15,Wireless Headphones,Electronics,North,5,434.88,162.58
+2025-07-16,USB-C Hub,Accessories,East,7,294.76,137.24
+2025-07-17,Smartphone X,Electronics,North,2,1139.72,333.44
+2025-07-17,Smartphone X,Electronics,North,1,622.28,211.23
+2025-07-19,Monitor 24,Electronics,South,7,1179.56,298.97
+2025-07-20,Mechanical Keyboard,Accessories,South,3,249.01,108.22
+2025-07-20,USB-C Hub,Accessories,South,5,209.98,96.3
+2025-07-20,Monitor 24,Electronics,North,6,1058.66,341.24
+2025-07-21,Monitor 24,Electronics,South,7,1313.99,496.14
+2025-07-22,Standing Desk,Furniture,North,3,869.27,331.67
+2025-07-22,Standing Desk,Furniture,South,6,1645.71,622.3
+2025-07-22,Mechanical Keyboard,Accessories,South,5,407.81,181.1
+2025-07-23,Wireless Headphones,Electronics,South,8,685.3,243.98
+2025-07-24,Mechanical Keyboard,Accessories,East,4,329.36,144.74
+2025-07-25,Wireless Headphones,Electronics,East,6,513.87,203.58
+2025-07-25,Wireless Headphones,Electronics,South,6,566.7,224.84
+2025-07-25,USB-C Hub,Accessories,East,9,397.13,204.16
+2025-07-26,Office Chair,Furniture,North,3,524.91,213.79
+2025-07-26,Standing Desk,Furniture,East,4,1030.65,352.98
+2025-07-26,Backpack,Accessories,East,2,103.67,45.59
+2025-07-26,USB-C Hub,Accessories,South,5,213.2,103.23
+2025-07-27,Wireless Headphones,Electronics,West,6,514.46,193.58
+2025-07-27,Mechanical Keyboard,Accessories,East,6,500.81,239.2
+2025-07-27,Backpack,Accessories,North,3,158.1,77.03
+2025-07-27,Smartphone X,Electronics,North,3,1805.57,607.29
+2025-07-28,Mechanical Keyboard,Accessories,South,8,627.36,263.03
+2025-07-28,Monitor 24,Electronics,East,8,1510.72,551.16
+2025-07-29,Monitor 24,Electronics,West,5,915.45,326.74
+2025-07-29,Standing Desk,Furniture,East,10,2779.45,928.08
+2025-07-30,Desk Lamp,Furniture,West,4,192.89,95.33
+2025-07-30,Mechanical Keyboard,Accessories,West,6,490.61,224.95
+2025-07-31,Backpack,Accessories,West,7,348.47,163.99
+2025-07-31,Desk Lamp,Furniture,South,5,250.0,130.19
+2025-08-02,Smartphone X,Electronics,West,5,2742.46,670.11
+2025-08-03,Wireless Headphones,Electronics,West,6,481.58,153.94
+2025-08-03,Desk Lamp,Furniture,North,3,131.9,54.95
+2025-08-03,Desk Lamp,Furniture,West,6,275.9,127.43
+2025-08-04,Standing Desk,Furniture,North,4,1087.68,382.83
+2025-08-04,USB-C Hub,Accessories,West,5,218.11,104.63
+2025-08-04,Office Chair,Furniture,West,4,603.34,169.0
+2025-08-04,Monitor 24,Electronics,South,5,823.33,233.9
+2025-08-04,Laptop Pro,Electronics,South,6,5641.25,730.5
+2025-08-05,Backpack,Accessories,South,3,138.77,54.27
+2025-08-06,Smartphone X,Electronics,North,4,2257.4,536.47
+2025-08-06,Laptop Pro,Electronics,North,8,7653.66,1309.41
+2025-08-07,Smartphone X,Electronics,North,4,2329.48,717.52
+2025-08-08,Monitor 24,Electronics,South,7,1253.09,432.66
+2025-08-08,Smartphone X,Electronics,North,9,5348.33,1663.9
+2025-08-08,Wireless Headphones,Electronics,West,8,664.11,203.17
+2025-08-09,Standing Desk,Furniture,North,3,808.81,281.06
+2025-08-09,Mechanical Keyboard,Accessories,North,7,543.46,211.27
+2025-08-09,Desk Lamp,Furniture,South,2,93.25,43.17
+2025-08-09,USB-C Hub,Accessories,North,5,218.76,103.18
+2025-08-09,USB-C Hub,Accessories,North,7,316.78,161.67
+2025-08-11,USB-C Hub,Accessories,South,4,168.2,76.24
+2025-08-11,Desk Lamp,Furniture,West,8,348.57,147.86
+2025-08-11,USB-C Hub,Accessories,West,5,222.09,107.09
+2025-08-11,Monitor 24,Electronics,East,7,1265.0,440.66
+2025-08-12,Mechanical Keyboard,Accessories,East,7,497.54,198.04
+2025-08-12,Office Chair,Furniture,East,4,677.42,215.42
+2025-08-13,Backpack,Accessories,West,3,151.79,67.35
+2025-08-13,Desk Lamp,Furniture,North,1,47.37,21.95
+2025-08-14,Office Chair,Furniture,East,8,1320.11,422.99
+2025-08-14,Standing Desk,Furniture,North,4,1011.33,261.44
+2025-08-14,Smartphone X,Electronics,West,5,2914.49,860.01
+2025-08-14,Mechanical Keyboard,Accessories,South,8,619.09,245.03
+2025-08-15,USB-C Hub,Accessories,South,2,87.49,45.3
+2025-08-15,Standing Desk,Furniture,North,3,782.18,256.42
+2025-08-15,Laptop Pro,Electronics,North,4,3532.49,355.04
+2025-08-15,USB-C Hub,Accessories,East,3,126.59,56.96
+2025-08-15,Smartphone X,Electronics,North,5,3085.07,957.89
+2025-08-15,Standing Desk,Furniture,West,3,752.12,214.93
+2025-08-17,Backpack,Accessories,North,3,147.13,63.89
+2025-08-17,Backpack,Accessories,West,2,94.76,40.37
+2025-08-17,Mechanical Keyboard,Accessories,West,3,232.78,96.63
+2025-08-17,USB-C Hub,Accessories,South,7,304.8,144.62
+2025-08-18,Laptop Pro,Electronics,South,6,5586.32,793.28
+2025-08-18,USB-C Hub,Accessories,West,4,179.2,88.2
+2025-08-18,USB-C Hub,Accessories,North,7,296.88,143.27
+2025-08-18,Wireless Headphones,Electronics,West,8,664.64,201.26
+2025-08-18,Backpack,Accessories,West,5,252.97,106.78
+2025-08-19,USB-C Hub,Accessories,North,6,247.34,109.35
+2025-08-19,Laptop Pro,Electronics,East,7,6674.65,1439.32
+2025-08-20,Mechanical Keyboard,Accessories,West,4,312.01,135.18
+2025-08-20,Backpack,Accessories,West,3,151.26,63.74
+2025-08-20,Mechanical Keyboard,Accessories,South,6,487.52,233.24
+2025-08-21,Office Chair,Furniture,South,5,855.48,275.84
+2025-08-21,Laptop Pro,Electronics,West,5,5013.8,980.55
+2025-08-21,Monitor 24,Electronics,South,3,512.34,160.11
+2025-08-21,Wireless Headphones,Electronics,West,4,320.98,101.03
+2025-08-21,Mechanical Keyboard,Accessories,West,3,231.71,103.31
+2025-08-22,Standing Desk,Furniture,East,4,1093.6,364.78
+2025-08-22,Standing Desk,Furniture,West,5,1235.39,341.14
+2025-08-22,Wireless Headphones,Electronics,North,8,659.98,222.78
+2025-08-22,Backpack,Accessories,South,5,248.56,111.43
+2025-08-22,USB-C Hub,Accessories,East,5,221.65,110.63
+2025-08-22,USB-C Hub,Accessories,North,5,228.95,123.2
+2025-08-23,Mechanical Keyboard,Accessories,East,9,657.24,264.0
+2025-08-24,Office Chair,Furniture,South,6,954.41,307.68
+2025-08-24,Desk Lamp,Furniture,West,5,237.04,110.92
+2025-08-24,Smartphone X,Electronics,South,5,2932.36,845.82
+2025-08-25,Wireless Headphones,Electronics,West,5,423.36,147.62
+2025-08-25,USB-C Hub,Accessories,North,2,84.42,41.2
+2025-08-25,Smartphone X,Electronics,North,4,2175.41,595.14
+2025-08-25,USB-C Hub,Accessories,West,1,45.82,22.86
+2025-08-25,Monitor 24,Electronics,East,3,537.63,186.64
+2025-08-25,Laptop Pro,Electronics,West,5,5005.3,906.24
+2025-08-26,Laptop Pro,Electronics,South,8,7501.22,1297.86
+2025-08-26,Smartphone X,Electronics,North,4,2409.48,683.78
+2025-08-26,Monitor 24,Electronics,East,5,846.37,243.96
+2025-08-27,Smartphone X,Electronics,West,6,3443.07,851.16
+2025-08-27,USB-C Hub,Accessories,North,4,168.5,84.53
+2025-08-27,Monitor 24,Electronics,East,6,1009.18,311.35
+2025-08-27,Backpack,Accessories,South,4,206.97,97.51
+2025-08-27,Desk Lamp,Furniture,South,3,132.55,53.82
+2025-08-28,USB-C Hub,Accessories,North,4,160.64,72.76
+2025-08-28,Mechanical Keyboard,Accessories,West,5,395.88,169.54
+2025-08-28,Standing Desk,Furniture,South,7,1711.88,382.75
+2025-08-28,Monitor 24,Electronics,West,2,349.66,105.4
+2025-08-28,Office Chair,Furniture,North,6,909.49,241.58
+2025-08-28,Smartphone X,Electronics,East,6,3352.91,890.59
+2025-08-28,Laptop Pro,Electronics,East,3,2809.79,500.1
+2025-08-29,Smartphone X,Electronics,West,3,1655.76,323.12
+2025-08-29,Smartphone X,Electronics,East,8,4855.35,1307.13
+2025-08-29,Laptop Pro,Electronics,South,1,893.88,137.61
+2025-08-30,Smartphone X,Electronics,East,2,1119.68,292.08
+2025-08-31,Wireless Headphones,Electronics,North,7,570.99,183.64
+2025-08-31,USB-C Hub,Accessories,South,7,280.16,119.51
+2025-09-01,Backpack,Accessories,East,8,377.52,155.87
+2025-09-01,Office Chair,Furniture,West,3,445.59,112.35
+2025-09-01,Office Chair,Furniture,North,4,667.8,229.04
+2025-09-01,Office Chair,Furniture,North,6,904.31,278.89
+2025-09-02,Smartphone X,Electronics,North,5,3027.83,978.25
+2025-09-02,Office Chair,Furniture,East,5,811.72,270.96
+2025-09-02,Standing Desk,Furniture,East,4,975.88,282.58
+2025-09-03,USB-C Hub,Accessories,South,7,301.34,149.03
+2025-09-03,Mechanical Keyboard,Accessories,East,6,449.19,175.21
+2025-09-03,Backpack,Accessories,West,5,244.54,96.18
+2025-09-03,Desk Lamp,Furniture,North,6,271.72,126.99
+2025-09-04,Mechanical Keyboard,Accessories,South,7,512.29,189.78
+2025-09-04,Laptop Pro,Electronics,East,7,6665.34,1404.0
+2025-09-05,Laptop Pro,Electronics,West,6,5602.07,940.45
+2025-09-06,Office Chair,Furniture,East,3,491.07,145.74
+2025-09-06,Standing Desk,Furniture,South,3,802.95,271.89
+2025-09-06,Smartphone X,Electronics,North,5,3004.69,805.15
+2025-09-06,Mechanical Keyboard,Accessories,South,4,299.01,127.42
+2025-09-06,Laptop Pro,Electronics,South,5,4899.72,931.4
+2025-09-06,Standing Desk,Furniture,East,3,715.75,189.93
+2025-09-06,Backpack,Accessories,North,5,225.19,81.37
+2025-09-06,Standing Desk,Furniture,South,5,1310.51,399.32
+2025-09-06,Office Chair,Furniture,South,6,911.82,247.62
+2025-09-07,Backpack,Accessories,East,3,138.58,51.28
+2025-09-07,Backpack,Accessories,South,10,468.33,185.1
+2025-09-07,USB-C Hub,Accessories,West,2,90.25,45.39
+2025-09-07,Office Chair,Furniture,North,6,980.62,317.38
+2025-09-07,Laptop Pro,Electronics,West,8,7437.65,1006.0
+2025-09-08,Monitor 24,Electronics,North,6,949.72,261.33
+2025-09-09,USB-C Hub,Accessories,East,5,205.3,96.2
+2025-09-09,Office Chair,Furniture,West,6,887.79,241.3
+2025-09-10,Standing Desk,Furniture,West,3,746.19,229.94
+2025-09-10,Desk Lamp,Furniture,North,2,82.37,30.45
+2025-09-11,Monitor 24,Electronics,West,5,873.55,296.8
+2025-09-11,Backpack,Accessories,West,3,139.24,56.02
+2025-09-11,Wireless Headphones,Electronics,South,8,701.18,285.7
+2025-09-12,Wireless Headphones,Electronics,East,7,580.96,200.92
+2025-09-12,Laptop Pro,Electronics,East,4,3894.69,652.39
+2025-09-12,USB-C Hub,Accessories,West,6,245.72,119.49
+2025-09-13,Office Chair,Furniture,South,6,884.86,197.01
+2025-09-13,Monitor 24,Electronics,West,4,661.66,186.94
+2025-09-13,Office Chair,Furniture,South,4,671.88,235.36
+2025-09-13,Mechanical Keyboard,Accessories,East,8,589.82,226.15
+2025-09-14,Wireless Headphones,Electronics,North,5,431.79,141.46
+2025-09-15,Backpack,Accessories,North,7,344.43,138.39
+2025-09-15,Backpack,Accessories,West,9,407.88,147.1
+2025-09-15,Wireless Headphones,Electronics,East,6,467.86,153.25
+2025-09-15,USB-C Hub,Accessories,North,4,162.76,79.89
+2025-09-15,Smartphone X,Electronics,South,3,1752.53,515.66
+2025-09-15,USB-C Hub,Accessories,East,5,216.18,106.56
+2025-09-15,Wireless Headphones,Electronics,West,6,470.98,131.58
+2025-09-16,Wireless Headphones,Electronics,West,5,433.75,144.9
+2025-09-16,Laptop Pro,Electronics,North,4,3553.86,349.99
+2025-09-16,Backpack,Accessories,North,3,148.7,66.91
+2025-09-16,Office Chair,Furniture,East,3,479.76,160.28
+2025-09-16,Mechanical Keyboard,Accessories,South,5,396.22,174.01
+2025-09-17,USB-C Hub,Accessories,East,6,237.42,102.98
+2025-09-17,Mechanical Keyboard,Accessories,West,4,314.13,133.9
+2025-09-17,Standing Desk,Furniture,North,7,1870.48,674.48
+2025-09-17,Monitor 24,Electronics,South,4,701.89,215.03
+2025-09-18,Wireless Headphones,Electronics,East,2,170.8,62.92
+2025-09-18,Monitor 24,Electronics,West,4,698.64,204.89
+2025-09-19,Desk Lamp,Furniture,North,5,229.7,105.48
+2025-09-19,Backpack,Accessories,East,7,316.18,130.75
+2025-09-19,USB-C Hub,Accessories,South,5,220.62,108.13
+2025-09-19,Standing Desk,Furniture,East,4,988.0,307.34
+2025-09-19,Standing Desk,Furniture,East,9,2213.5,542.19
+2025-09-19,Monitor 24,Electronics,West,3,529.9,189.55
+2025-09-20,Wireless Headphones,Electronics,South,5,418.54,158.59
+2025-09-20,Backpack,Accessories,East,5,240.55,97.86
+2025-09-20,Smartphone X,Electronics,South,3,1681.29,455.33
+2025-09-21,Office Chair,Furniture,South,2,323.19,100.27
+2025-09-21,USB-C Hub,Accessories,North,5,208.26,97.84
+2025-09-21,Backpack,Accessories,West,4,194.15,82.64
+2025-09-23,Smartphone X,Electronics,South,4,2131.07,476.58
+2025-09-23,USB-C Hub,Accessories,North,4,160.78,68.22
+2025-09-24,Smartphone X,Electronics,West,6,3601.13,1013.4
+2025-09-25,Wireless Headphones,Electronics,West,4,335.96,110.8
+2025-09-25,USB-C Hub,Accessories,North,4,158.28,74.41
+2025-09-25,Standing Desk,Furniture,West,6,1601.65,568.46
+2025-09-26,Wireless Headphones,Electronics,South,4,336.16,112.5
+2025-09-26,Office Chair,Furniture,South,4,642.2,181.65
+2025-09-26,Smartphone X,Electronics,West,5,2977.32,789.66
+2025-09-26,Smartphone X,Electronics,North,5,2920.84,772.1
+2025-09-26,Backpack,Accessories,East,6,284.18,121.9
+2025-09-26,Laptop Pro,Electronics,North,4,3649.46,456.1
+2025-09-27,Laptop Pro,Electronics,South,3,2824.07,571.1
+2025-09-27,Backpack,Accessories,North,2,96.35,37.05
+2025-09-27,Mechanical Keyboard,Accessories,East,6,466.12,189.56
+2025-09-28,Backpack,Accessories,North,7,316.77,126.77
+2025-09-28,Wireless Headphones,Electronics,North,4,351.56,125.07
+2025-09-29,Office Chair,Furniture,North,4,661.83,217.38
+2025-09-29,Smartphone X,Electronics,South,3,1636.8,441.94
+2025-09-29,Standing Desk,Furniture,West,3,769.55,239.93
+2025-09-29,USB-C Hub,Accessories,North,7,315.8,153.41
+2025-09-29,Smartphone X,Electronics,East,5,3004.51,1026.56
+2025-09-30,Office Chair,Furniture,East,5,764.92,183.49
+2025-09-30,USB-C Hub,Accessories,South,7,297.71,136.89
+2025-10-01,Monitor 24,Electronics,South,4,685.94,206.55
+2025-10-01,Standing Desk,Furniture,East,4,1055.73,301.07
+2025-10-01,Smartphone X,Electronics,South,8,4916.81,1646.81
+2025-10-02,Wireless Headphones,Electronics,East,5,398.92,109.62
+2025-10-02,USB-C Hub,Accessories,South,4,165.68,76.91
+2025-10-03,USB-C Hub,Accessories,West,7,313.51,153.27
+2025-10-03,Wireless Headphones,Electronics,East,7,569.91,171.27
+2025-10-03,Monitor 24,Electronics,West,2,337.96,112.19
+2025-10-03,Smartphone X,Electronics,North,4,2470.44,811.43
+2025-10-04,Backpack,Accessories,South,10,506.45,210.7
+2025-10-05,Office Chair,Furniture,North,6,903.81,255.86
+2025-10-05,Monitor 24,Electronics,West,4,664.48,201.89
+2025-10-05,Wireless Headphones,Electronics,East,2,162.38,45.95
+2025-10-06,Monitor 24,Electronics,East,4,683.13,197.39
+2025-10-06,Mechanical Keyboard,Accessories,North,8,620.09,276.48
+2025-10-06,Monitor 24,Electronics,South,6,1010.19,275.62
+2025-10-07,Laptop Pro,Electronics,South,5,4997.76,1207.36
+2025-10-07,Mechanical Keyboard,Accessories,West,4,310.49,127.66
+2025-10-07,Mechanical Keyboard,Accessories,South,3,219.87,80.32
+2025-10-07,Wireless Headphones,Electronics,West,5,447.77,168.34
+2025-10-08,USB-C Hub,Accessories,South,2,81.38,38.58
+2025-10-08,Wireless Headphones,Electronics,North,4,347.47,135.6
+2025-10-08,Wireless Headphones,Electronics,North,6,481.15,161.26
+2025-10-08,Mechanical Keyboard,Accessories,North,6,434.6,160.26
+2025-10-08,Desk Lamp,Furniture,East,4,170.73,69.06
+2025-10-09,Monitor 24,Electronics,West,6,975.98,278.72
+2025-10-10,Laptop Pro,Electronics,South,3,2975.2,630.39
+2025-10-10,Monitor 24,Electronics,East,3,536.69,162.19
+2025-10-11,Backpack,Accessories,North,4,199.27,92.3
+2025-10-11,Laptop Pro,Electronics,North,4,3972.57,861.72
+2025-10-11,Desk Lamp,Furniture,East,1,44.98,21.26
+2025-10-11,Desk Lamp,Furniture,South,3,127.63,53.16
+2025-10-11,Office Chair,Furniture,West,4,689.26,247.49
+2025-10-11,Office Chair,Furniture,South,5,826.68,262.39
+2025-10-11,Office Chair,Furniture,East,7,1057.04,322.99
+2025-10-12,Wireless Headphones,Electronics,South,10,888.69,322.54
+2025-10-12,Backpack,Accessories,South,4,186.55,72.99
+2025-10-12,Desk Lamp,Furniture,East,4,188.77,87.82
+2025-10-12,Smartphone X,Electronics,East,11,6743.71,2394.91
+2025-10-13,Backpack,Accessories,East,3,139.49,52.46
+2025-10-13,Monitor 24,Electronics,South,5,821.17,232.12
+2025-10-13,Desk Lamp,Furniture,South,5,229.88,108.65
+2025-10-13,Smartphone X,Electronics,North,5,2874.8,871.24
+2025-10-13,USB-C Hub,Accessories,South,5,222.3,106.66
+2025-10-13,Laptop Pro,Electronics,East,4,3965.93,767.46
+2025-10-13,Backpack,Accessories,South,7,328.69,137.32
+2025-10-14,USB-C Hub,Accessories,North,3,126.33,61.39
+2025-10-14,Standing Desk,Furniture,West,6,1475.37,455.16
+2025-10-14,Desk Lamp,Furniture,North,4,177.95,73.24
+2025-10-14,Mechanical Keyboard,Accessories,East,4,294.89,113.43
+2025-10-14,Monitor 24,Electronics,East,6,981.42,264.54
+2025-10-14,Wireless Headphones,Electronics,East,6,482.69,167.92
+2025-10-15,Mechanical Keyboard,Accessories,West,10,786.45,339.68
+2025-10-15,Monitor 24,Electronics,North,4,671.88,189.78
+2025-10-15,Monitor 24,Electronics,North,7,1225.5,346.29
+2025-10-16,Desk Lamp,Furniture,South,4,185.05,79.65
+2025-10-16,Laptop Pro,Electronics,East,5,4913.36,836.72
+2025-10-16,Smartphone X,Electronics,South,4,2243.53,596.26
+2025-10-16,Mechanical Keyboard,Accessories,East,5,402.98,179.2
+2025-10-17,Office Chair,Furniture,North,4,604.25,187.9
+2025-10-17,Smartphone X,Electronics,North,6,3715.96,1228.74
+2025-10-17,USB-C Hub,Accessories,South,7,305.0,156.03
+2025-10-17,USB-C Hub,Accessories,West,6,270.84,142.02
+2025-10-18,Mechanical Keyboard,Accessories,South,4,292.52,119.79
+2025-10-19,USB-C Hub,Accessories,North,7,280.14,123.92
+2025-10-19,Mechanical Keyboard,Accessories,South,3,219.22,86.76
+2025-10-19,Backpack,Accessories,East,8,415.21,178.61
+2025-10-19,Backpack,Accessories,South,5,255.1,114.97
+2025-10-20,Smartphone X,Electronics,South,4,2449.6,727.7
+2025-10-20,Monitor 24,Electronics,North,5,890.15,254.39
+2025-10-20,Desk Lamp,Furniture,East,4,179.84,75.64
+2025-10-21,USB-C Hub,Accessories,North,2,89.89,47.49
+2025-10-21,Smartphone X,Electronics,East,4,2293.32,644.49
+2025-10-21,Monitor 24,Electronics,North,4,697.94,245.38
+2025-10-21,Laptop Pro,Electronics,North,7,6729.96,1563.52
+2025-10-21,Office Chair,Furniture,West,6,1002.52,369.68
+2025-10-22,Backpack,Accessories,North,4,188.13,74.47
+2025-10-22,Standing Desk,Furniture,South,4,991.73,274.79
+2025-10-22,Smartphone X,Electronics,North,5,3081.18,966.9
+2025-10-22,USB-C Hub,Accessories,South,6,252.77,117.93
+2025-10-22,Mechanical Keyboard,Accessories,South,7,504.35,183.32
+2025-10-23,Laptop Pro,Electronics,West,10,9386.33,1627.14
+2025-10-23,Backpack,Accessories,North,6,304.67,132.03
+2025-10-23,Desk Lamp,Furniture,West,3,130.61,58.14
+2025-10-23,Smartphone X,Electronics,South,8,4381.5,1218.77
+2025-10-24,Mechanical Keyboard,Accessories,West,5,362.34,141.89
+2025-10-24,USB-C Hub,Accessories,North,5,224.88,109.65
+2025-10-24,Mechanical Keyboard,Accessories,South,3,212.86,70.56
+2025-10-24,Desk Lamp,Furniture,North,4,187.99,90.93
+2025-10-24,Backpack,Accessories,North,7,335.94,147.66
+2025-10-24,Wireless Headphones,Electronics,East,6,491.93,145.73
+2025-10-25,Wireless Headphones,Electronics,South,3,267.65,100.16
+2025-10-25,Office Chair,Furniture,East,4,671.82,243.28
+2025-10-25,Office Chair,Furniture,South,5,776.28,226.55
+2025-10-25,Mechanical Keyboard,Accessories,South,8,635.93,260.52
+2025-10-25,Smartphone X,Electronics,North,7,4162.84,1367.33
+2025-10-25,Laptop Pro,Electronics,East,2,1910.13,306.17
+2025-10-26,Monitor 24,Electronics,West,6,984.26,246.13
+2025-10-26,Monitor 24,Electronics,East,6,1038.81,292.96
+2025-10-27,Backpack,Accessories,North,2,104.52,47.25
+2025-10-27,Backpack,Accessories,West,1,47.33,18.52
+2025-10-27,Monitor 24,Electronics,West,4,640.01,177.56
+2025-10-27,Desk Lamp,Furniture,East,7,325.57,147.93
+2025-10-28,Smartphone X,Electronics,East,5,2727.13,664.37
+2025-10-28,Mechanical Keyboard,Accessories,North,2,150.56,56.56
+2025-10-28,Standing Desk,Furniture,South,7,1760.64,497.33
+2025-10-28,Laptop Pro,Electronics,North,6,5405.72,482.96
+2025-10-29,Backpack,Accessories,South,5,230.25,82.52
+2025-10-29,Wireless Headphones,Electronics,West,8,653.81,196.74
+2025-10-29,Standing Desk,Furniture,North,6,1615.93,500.63
+2025-10-29,Mechanical Keyboard,Accessories,East,6,488.41,228.95
+2025-10-29,Backpack,Accessories,West,9,471.55,218.81
+2025-10-30,Backpack,Accessories,West,7,343.34,158.88
+2025-10-30,Wireless Headphones,Electronics,North,4,344.52,136.53
+2025-10-31,USB-C Hub,Accessories,South,4,161.79,69.71
+2025-10-31,Monitor 24,Electronics,West,4,684.79,214.09
+2025-11-01,Standing Desk,Furniture,South,5,1422.53,547.94
+2025-11-01,Office Chair,Furniture,East,3,506.02,171.77
+2025-11-02,Desk Lamp,Furniture,East,4,186.41,89.84
+2025-11-03,Monitor 24,Electronics,North,7,1219.13,413.86
+2025-11-04,Office Chair,Furniture,South,2,360.1,137.84
+2025-11-05,Desk Lamp,Furniture,South,8,368.85,173.3
+2025-11-05,Laptop Pro,Electronics,South,8,7413.22,1277.22
+2025-11-05,Standing Desk,Furniture,West,4,1028.21,343.79
+2025-11-05,Wireless Headphones,Electronics,North,5,428.86,161.23
+2025-11-06,Smartphone X,Electronics,North,3,1820.75,570.76
+2025-11-07,Wireless Headphones,Electronics,North,3,271.62,101.1
+2025-11-08,Smartphone X,Electronics,North,1,596.98,161.99
+2025-11-08,Mechanical Keyboard,Accessories,East,5,425.42,189.4
+2025-11-08,Monitor 24,Electronics,North,3,521.05,175.17
+2025-11-08,Desk Lamp,Furniture,West,5,229.36,99.57
+2025-11-09,Monitor 24,Electronics,West,7,1278.77,465.27
+2025-11-09,Office Chair,Furniture,North,4,636.59,179.71
+2025-11-09,USB-C Hub,Accessories,West,6,268.46,144.3
+2025-11-09,Desk Lamp,Furniture,East,3,137.07,62.75
+2025-11-09,Backpack,Accessories,West,4,197.37,82.75
+2025-11-10,USB-C Hub,Accessories,East,7,324.07,171.35
+2025-11-10,Mechanical Keyboard,Accessories,East,4,328.02,137.73
+2025-11-10,Smartphone X,Electronics,South,8,4554.69,1142.47
+2025-11-10,Mechanical Keyboard,Accessories,South,5,386.98,157.77
+2025-11-10,Monitor 24,Electronics,North,4,680.52,175.17
+2025-11-10,Standing Desk,Furniture,East,3,863.35,308.39
+2025-11-11,Mechanical Keyboard,Accessories,North,3,247.68,118.01
+2025-11-11,Desk Lamp,Furniture,South,6,280.05,127.07
+2025-11-11,Backpack,Accessories,North,7,359.25,158.51
+2025-11-12,Office Chair,Furniture,East,6,951.32,283.83
+2025-11-12,USB-C Hub,Accessories,East,3,143.22,78.59
+2025-11-13,Office Chair,Furniture,South,3,512.66,163.09
+2025-11-13,Smartphone X,Electronics,North,2,1212.07,374.89
+2025-11-13,Laptop Pro,Electronics,West,2,2090.33,605.38
+2025-11-13,Mechanical Keyboard,Accessories,North,4,318.02,141.39
+2025-11-14,Laptop Pro,Electronics,East,5,4724.38,760.21
+2025-11-14,Office Chair,Furniture,West,6,992.02,353.14
+2025-11-15,USB-C Hub,Accessories,East,5,211.18,96.28
+2025-11-15,Standing Desk,Furniture,South,9,2423.3,730.3
+2025-11-15,USB-C Hub,Accessories,North,4,177.05,89.23
+2025-11-15,Desk Lamp,Furniture,South,4,195.73,97.1
+2025-11-16,Laptop Pro,Electronics,West,4,3863.41,691.67
+2025-11-16,Desk Lamp,Furniture,East,4,179.66,80.5
+2025-11-16,Wireless Headphones,Electronics,South,4,361.99,149.08
+2025-11-17,Monitor 24,Electronics,East,4,686.98,197.17
+2025-11-17,Wireless Headphones,Electronics,North,6,513.92,173.97
+2025-11-17,Wireless Headphones,Electronics,North,5,451.82,188.21
+2025-11-17,Mechanical Keyboard,Accessories,East,4,322.73,150.2
+2025-11-18,Mechanical Keyboard,Accessories,East,5,377.44,160.6
+2025-11-18,Desk Lamp,Furniture,East,6,267.23,124.58
+2025-11-18,USB-C Hub,Accessories,South,5,240.41,131.09
+2025-11-18,Wireless Headphones,Electronics,East,6,526.69,212.75
+2025-11-19,Standing Desk,Furniture,West,5,1267.89,384.57
+2025-11-20,Monitor 24,Electronics,South,9,1570.08,526.49
+2025-11-20,USB-C Hub,Accessories,West,6,273.68,138.51
+2025-11-21,Wireless Headphones,Electronics,West,1,95.38,42.22
+2025-11-21,Desk Lamp,Furniture,West,8,391.33,189.29
+2025-11-21,Mechanical Keyboard,Accessories,East,6,511.94,254.48
+2025-11-22,Smartphone X,Electronics,West,6,3640.96,1132.21
+2025-11-22,Backpack,Accessories,South,5,243.88,102.79
+2025-11-22,Smartphone X,Electronics,East,7,4201.66,1287.81
+2025-11-22,Laptop Pro,Electronics,North,4,3672.88,548.88
+2025-11-22,Monitor 24,Electronics,West,4,733.6,281.43
+2025-11-22,Office Chair,Furniture,North,5,812.12,269.55
+2025-11-23,Mechanical Keyboard,Accessories,West,3,255.27,115.16
+2025-11-23,Smartphone X,Electronics,East,7,4071.19,1270.85
+2025-11-24,Backpack,Accessories,North,9,482.68,221.42
+2025-11-24,Standing Desk,Furniture,West,7,1957.58,663.37
+2025-11-24,Standing Desk,Furniture,West,2,530.79,191.85
+2025-11-25,Laptop Pro,Electronics,West,4,3970.07,911.15
+2025-11-25,Wireless Headphones,Electronics,West,5,455.82,190.33
+2025-11-25,Office Chair,Furniture,East,8,1294.81,456.38
+2025-11-25,Wireless Headphones,Electronics,South,3,256.06,88.38
+2025-11-26,Backpack,Accessories,West,1,54.28,25.06
+2025-11-26,Backpack,Accessories,West,7,364.95,163.24
+2025-11-26,Desk Lamp,Furniture,South,7,331.91,147.49
+2025-11-26,Laptop Pro,Electronics,South,5,5055.14,1363.73
+2025-11-26,Backpack,Accessories,East,4,218.77,101.97
+2025-11-26,Laptop Pro,Electronics,East,3,2841.94,591.74
+2025-11-27,Office Chair,Furniture,West,3,474.26,148.36
+2025-11-27,Standing Desk,Furniture,South,10,2620.65,803.28
+2025-11-28,Monitor 24,Electronics,South,3,545.28,194.66
+2025-11-29,Wireless Headphones,Electronics,West,3,263.59,102.21
+2025-11-29,USB-C Hub,Accessories,South,3,134.59,71.2
+2025-11-29,Desk Lamp,Furniture,North,3,143.37,67.55
+2025-11-30,Backpack,Accessories,East,12,629.9,307.12
+2025-12-01,Backpack,Accessories,East,2,114.41,60.65
+2025-12-01,Standing Desk,Furniture,West,10,2801.95,1004.83
+2025-12-01,Smartphone X,Electronics,West,4,2663.83,915.06
+2025-12-02,Wireless Headphones,Electronics,East,6,589.09,269.43
+2025-12-02,USB-C Hub,Accessories,South,4,179.28,94.5
+2025-12-03,Backpack,Accessories,South,5,291.64,151.61
+2025-12-03,Mechanical Keyboard,Accessories,West,4,317.09,137.07
+2025-12-03,USB-C Hub,Accessories,East,6,295.77,171.3
+2025-12-04,Smartphone X,Electronics,North,10,6215.65,1782.21
+2025-12-04,USB-C Hub,Accessories,South,4,192.08,104.02
+2025-12-05,Wireless Headphones,Electronics,South,8,807.08,376.63
+2025-12-05,Desk Lamp,Furniture,North,4,207.68,106.6
+2025-12-05,Smartphone X,Electronics,North,7,4658.07,1830.51
+2025-12-05,Standing Desk,Furniture,West,5,1374.05,497.7
+2025-12-06,Mechanical Keyboard,Accessories,North,3,271.38,131.51
+2025-12-08,Desk Lamp,Furniture,South,4,206.01,110.1
+2025-12-08,Smartphone X,Electronics,North,11,6860.01,2304.63
+2025-12-08,Monitor 24,Electronics,South,2,379.84,126.9
+2025-12-08,Mechanical Keyboard,Accessories,South,5,415.81,194.86
+2025-12-08,Mechanical Keyboard,Accessories,West,5,453.16,222.66
+2025-12-09,Desk Lamp,Furniture,South,5,256.43,127.52
+2025-12-09,Laptop Pro,Electronics,East,3,3122.33,660.57
+2025-12-10,Office Chair,Furniture,East,7,1177.28,386.68
+2025-12-10,Wireless Headphones,Electronics,North,3,272.96,100.12
+2025-12-10,Wireless Headphones,Electronics,South,3,295.89,130.56
+2025-12-11,Office Chair,Furniture,West,6,1135.58,485.64
+2025-12-11,USB-C Hub,Accessories,North,7,318.59,165.04
+2025-12-11,Monitor 24,Electronics,East,8,1464.23,448.86
+2025-12-13,Desk Lamp,Furniture,East,5,246.38,115.37
+2025-12-13,Smartphone X,Electronics,West,3,2029.67,777.06
+2025-12-13,USB-C Hub,Accessories,West,9,404.24,199.65
+2025-12-14,USB-C Hub,Accessories,North,4,186.85,101.97
+2025-12-15,Desk Lamp,Furniture,North,2,103.22,50.29
+2025-12-16,Backpack,Accessories,West,6,319.51,158.32
+2025-12-16,Desk Lamp,Furniture,East,3,141.04,66.48
+2025-12-16,Desk Lamp,Furniture,West,4,210.45,108.13
+2025-12-16,Backpack,Accessories,North,9,515.03,253.08
+2025-12-17,USB-C Hub,Accessories,South,7,312.8,150.38
+2025-12-17,Monitor 24,Electronics,East,3,563.72,217.55
+2025-12-18,Mechanical Keyboard,Accessories,North,4,323.55,138.6
+2025-12-18,USB-C Hub,Accessories,North,4,197.63,113.25
+2025-12-19,Wireless Headphones,Electronics,South,3,292.18,134.9
+2025-12-19,Smartphone X,Electronics,West,6,4120.57,1490.02
+2025-12-19,Monitor 24,Electronics,West,6,1140.95,426.8
+2025-12-19,Laptop Pro,Electronics,North,4,3935.7,917.03
+2025-12-21,Office Chair,Furniture,South,4,689.09,258.87
+2025-12-21,Standing Desk,Furniture,North,10,2912.75,1198.08
+2025-12-21,Desk Lamp,Furniture,North,6,318.27,170.33
+2025-12-21,Office Chair,Furniture,South,3,566.79,255.23
+2025-12-22,Office Chair,Furniture,East,4,686.8,240.31
+2025-12-22,Office Chair,Furniture,North,3,564.54,242.06
+2025-12-22,Desk Lamp,Furniture,North,5,235.02,117.13
+2025-12-23,Smartphone X,Electronics,South,6,4023.52,1595.16
+2025-12-23,Office Chair,Furniture,North,2,346.48,118.73
+2025-12-23,Smartphone X,Electronics,South,2,1355.33,489.96
+2025-12-23,Mechanical Keyboard,Accessories,West,2,161.85,70.05
+2025-12-23,Smartphone X,Electronics,West,4,2620.05,1011.64
+2025-12-25,Desk Lamp,Furniture,North,8,381.58,178.78
+2025-12-25,Mechanical Keyboard,Accessories,East,4,363.06,186.59
+2025-12-25,Backpack,Accessories,East,3,156.15,76.15
+2025-12-25,Wireless Headphones,Electronics,North,7,665.3,297.94
+2025-12-25,Smartphone X,Electronics,West,5,3393.81,1406.74
+2025-12-26,Backpack,Accessories,South,4,235.16,117.46
+2025-12-26,Wireless Headphones,Electronics,East,4,374.05,147.81
+2025-12-26,Desk Lamp,Furniture,North,7,345.84,167.71
+2025-12-26,Monitor 24,Electronics,West,6,1083.14,346.45
+2025-12-27,Wireless Headphones,Electronics,North,7,623.11,245.4
+2025-12-27,Desk Lamp,Furniture,East,7,339.49,165.48
+2025-12-27,Desk Lamp,Furniture,West,7,338.04,153.89
+2025-12-27,Smartphone X,Electronics,West,8,5365.18,1922.42
+2025-12-27,Backpack,Accessories,South,7,376.86,176.2
+2025-12-28,Wireless Headphones,Electronics,North,6,586.71,237.52
+2025-12-28,Laptop Pro,Electronics,East,7,7217.78,1803.12
+2025-12-28,Office Chair,Furniture,South,7,1294.97,535.64
+2025-12-29,Office Chair,Furniture,South,6,1115.81,453.61
+2025-12-29,Office Chair,Furniture,West,5,886.08,363.36
+2025-12-29,Office Chair,Furniture,West,4,722.21,298.21
+2025-12-29,Office Chair,Furniture,North,5,889.51,354.44
+2025-12-29,Smartphone X,Electronics,North,5,3146.61,979.21
+2025-12-30,USB-C Hub,Accessories,South,6,283.94,146.29
+2025-12-30,Backpack,Accessories,West,4,223.58,107.92
+2025-12-30,Standing Desk,Furniture,North,6,1733.3,641.22
+2025-12-31,Wireless Headphones,Electronics,East,7,687.12,284.6
+2025-12-31,Desk Lamp,Furniture,East,6,301.4,148.28
+2025-12-31,Smartphone X,Electronics,East,4,2725.5,1034.02
+2026-01-01,USB-C Hub,Accessories,North,5,251.34,147.38
+2026-01-01,Backpack,Accessories,East,11,683.94,385.0
+2026-01-02,Laptop Pro,Electronics,East,8,9393.26,3355.47
+2026-01-02,Mechanical Keyboard,Accessories,North,3,276.96,144.49
+2026-01-02,Wireless Headphones,Electronics,East,6,583.58,236.32
+2026-01-03,Office Chair,Furniture,East,5,986.15,405.41
+2026-01-03,Desk Lamp,Furniture,North,6,312.91,162.55
+2026-01-03,Wireless Headphones,Electronics,West,5,517.02,236.49
+2026-01-04,Wireless Headphones,Electronics,North,5,499.48,218.91
+2026-01-04,Laptop Pro,Electronics,West,2,2286.77,638.2
+2026-01-04,Office Chair,Furniture,South,2,403.42,173.12
+2026-01-04,Backpack,Accessories,West,2,116.84,59.65
+2026-01-05,Standing Desk,Furniture,South,7,2173.04,988.54
+2026-01-05,Standing Desk,Furniture,East,5,1581.47,653.03
+2026-01-05,Monitor 24,Electronics,South,3,565.71,219.03
+2026-01-06,Backpack,Accessories,South,5,307.71,160.82
+2026-01-06,USB-C Hub,Accessories,South,4,189.74,102.02
+2026-01-06,Wireless Headphones,Electronics,East,3,306.87,138.77
+2026-01-07,Mechanical Keyboard,Accessories,South,4,373.12,200.69
+2026-01-07,Standing Desk,Furniture,East,6,1919.35,885.16
+2026-01-07,Laptop Pro,Electronics,North,5,5876.71,2050.35
+2026-01-07,Laptop Pro,Electronics,North,4,4373.23,1244.33
+2026-01-08,Laptop Pro,Electronics,South,5,5802.07,1931.31
+2026-01-08,Backpack,Accessories,North,2,115.25,62.59
+2026-01-08,Wireless Headphones,Electronics,East,7,669.08,273.71
+2026-01-09,Standing Desk,Furniture,North,4,1153.19,440.36
+2026-01-09,Backpack,Accessories,North,3,175.44,91.76
+2026-01-09,Laptop Pro,Electronics,West,5,5952.75,1997.53
+2026-01-10,Smartphone X,Electronics,West,6,4197.86,1640.5
+2026-01-10,Monitor 24,Electronics,South,2,425.67,188.23
+2026-01-10,Wireless Headphones,Electronics,South,8,815.69,356.41
+2026-01-10,Laptop Pro,Electronics,West,2,2086.98,616.01
+2026-01-10,Laptop Pro,Electronics,West,7,7672.67,2177.95
+2026-01-11,USB-C Hub,Accessories,South,4,195.95,109.3
+2026-01-11,Desk Lamp,Furniture,North,9,466.76,245.29
+2026-01-12,Monitor 24,Electronics,East,6,1192.75,487.84
+2026-01-12,Laptop Pro,Electronics,West,3,3392.47,1087.93
+2026-01-12,Office Chair,Furniture,West,3,539.31,213.62
+2026-01-12,Laptop Pro,Electronics,West,6,6707.42,1983.48
+2026-01-12,Office Chair,Furniture,West,3,559.91,245.88
+2026-01-13,Standing Desk,Furniture,West,7,2093.85,864.22
+2026-01-13,Monitor 24,Electronics,East,2,410.7,167.48
+2026-01-14,Standing Desk,Furniture,East,8,2434.79,960.52
+2026-01-14,Monitor 24,Electronics,East,4,762.61,293.85
+2026-01-15,Standing Desk,Furniture,West,4,1308.97,569.99
+2026-01-15,Smartphone X,Electronics,North,5,3382.05,1338.95
+2026-01-16,Smartphone X,Electronics,East,6,4057.91,1537.7
+2026-01-16,Smartphone X,Electronics,South,4,2820.49,1117.79
+2026-01-16,USB-C Hub,Accessories,South,2,96.73,52.92
+2026-01-17,Standing Desk,Furniture,North,5,1583.61,655.53
+2026-01-17,Mechanical Keyboard,Accessories,East,5,422.6,208.93
+2026-01-18,Smartphone X,Electronics,South,4,2739.44,1103.73
+2026-01-18,USB-C Hub,Accessories,East,7,381.03,224.94
+2026-01-18,Standing Desk,Furniture,South,7,2020.02,819.07
+2026-01-19,Mechanical Keyboard,Accessories,North,7,626.58,300.73
+2026-01-19,Desk Lamp,Furniture,East,4,214.66,120.37
+2026-01-19,Backpack,Accessories,South,5,279.3,134.56
+2026-01-19,Desk Lamp,Furniture,South,3,150.7,75.7
+2026-01-20,Mechanical Keyboard,Accessories,South,5,432.48,200.41
+2026-01-20,Standing Desk,Furniture,East,5,1461.97,598.09
+2026-01-20,Office Chair,Furniture,West,3,551.48,229.29
+2026-01-20,Office Chair,Furniture,West,7,1263.95,454.79
+2026-01-20,Monitor 24,Electronics,East,4,826.27,374.98
+2026-01-20,Desk Lamp,Furniture,South,5,248.08,123.98
+2026-01-21,Monitor 24,Electronics,East,6,1186.51,492.11
+2026-01-21,USB-C Hub,Accessories,North,7,353.0,204.28
+2026-01-21,Smartphone X,Electronics,West,6,4029.92,1549.73
+2026-01-21,Laptop Pro,Electronics,North,3,3505.43,1292.8
+2026-01-21,Monitor 24,Electronics,East,3,646.02,272.44
+2026-01-21,USB-C Hub,Accessories,East,4,199.5,110.2
+2026-01-21,Backpack,Accessories,West,6,335.33,173.8
+2026-01-21,Mechanical Keyboard,Accessories,South,2,183.08,95.97
+2026-01-22,Mechanical Keyboard,Accessories,North,6,576.51,316.1
+2026-01-23,Wireless Headphones,Electronics,West,5,499.48,230.69
+2026-01-23,Laptop Pro,Electronics,East,7,7643.57,2141.22
+2026-01-23,Smartphone X,Electronics,West,2,1414.73,581.28
+2026-01-23,Laptop Pro,Electronics,South,3,3469.86,1017.67
+2026-01-23,Wireless Headphones,Electronics,West,4,395.2,169.99
+2026-01-24,Monitor 24,Electronics,West,6,1165.36,484.88
+2026-01-24,Smartphone X,Electronics,East,3,1968.05,656.22
+2026-01-26,Smartphone X,Electronics,East,2,1315.38,431.26
+2026-01-26,Backpack,Accessories,East,4,228.27,113.35
+2026-01-27,Monitor 24,Electronics,South,6,1185.63,503.02
+2026-01-27,Mechanical Keyboard,Accessories,West,6,512.13,232.89
+2026-01-27,Laptop Pro,Electronics,West,4,4164.19,1181.15
+2026-01-27,Standing Desk,Furniture,North,9,2833.16,1123.63
+2026-01-27,Smartphone X,Electronics,North,6,3890.09,1369.92
+2026-01-28,USB-C Hub,Accessories,West,3,159.11,93.16
+2026-01-28,Backpack,Accessories,North,3,172.45,84.67
+2026-01-28,Smartphone X,Electronics,North,4,2832.89,1124.92
+2026-01-29,Office Chair,Furniture,South,5,902.45,324.09
+2026-01-29,Desk Lamp,Furniture,South,4,199.0,104.69
+2026-01-30,Office Chair,Furniture,North,5,1016.61,479.1
+2026-01-30,Wireless Headphones,Electronics,East,5,476.57,186.33
+2026-01-30,Office Chair,Furniture,North,5,981.22,450.73
+2026-01-31,Smartphone X,Electronics,South,6,4261.41,1716.61
+2026-01-31,Monitor 24,Electronics,South,5,1013.6,383.43
+2026-01-31,Office Chair,Furniture,West,3,602.56,280.1
+2026-01-31,Mechanical Keyboard,Accessories,South,4,345.56,155.28
+2026-01-31,Smartphone X,Electronics,North,4,2569.48,790.07
+2026-01-31,Standing Desk,Furniture,North,3,871.75,319.39
+2026-01-31,Desk Lamp,Furniture,South,7,377.79,198.88
+2026-02-01,Wireless Headphones,Electronics,North,7,746.05,376.23
+2026-02-01,Mechanical Keyboard,Accessories,North,6,592.1,326.67
+2026-02-02,Backpack,Accessories,West,4,246.74,140.73
+2026-02-02,Mechanical Keyboard,Accessories,East,2,176.01,82.19
+2026-02-02,Smartphone X,Electronics,West,6,4205.94,1599.77
+2026-02-02,Laptop Pro,Electronics,North,3,3306.34,977.59
+2026-02-02,Monitor 24,Electronics,North,5,1080.54,495.9
+2026-02-03,Monitor 24,Electronics,North,3,591.81,224.01
+2026-02-03,Mechanical Keyboard,Accessories,South,1,90.37,45.37
+2026-02-03,Desk Lamp,Furniture,West,6,336.24,177.96
+2026-02-03,Laptop Pro,Electronics,North,7,8161.37,2596.89
+2026-02-03,USB-C Hub,Accessories,South,8,439.15,254.25
+2026-02-03,Mechanical Keyboard,Accessories,North,5,475.15,246.86
+2026-02-04,Backpack,Accessories,West,2,117.67,61.63
+2026-02-04,Laptop Pro,Electronics,West,7,7706.76,2474.32
+2026-02-05,USB-C Hub,Accessories,North,9,466.82,271.38
+2026-02-05,Mechanical Keyboard,Accessories,South,3,263.71,133.69
+2026-02-05,Desk Lamp,Furniture,North,3,155.52,76.93
+2026-02-06,Monitor 24,Electronics,East,9,1880.98,753.62
+2026-02-06,Backpack,Accessories,North,7,444.69,259.23
+2026-02-06,Office Chair,Furniture,West,5,927.76,347.5
+2026-02-06,Smartphone X,Electronics,North,3,2036.71,704.45
+2026-02-06,Monitor 24,Electronics,North,4,877.19,399.48
+2026-02-06,Laptop Pro,Electronics,East,6,6533.41,1908.0
+2026-02-07,Standing Desk,Furniture,East,5,1527.82,678.68
+2026-02-07,Backpack,Accessories,South,6,354.42,177.55
+2026-02-07,Smartphone X,Electronics,North,7,5062.21,1996.85
+2026-02-08,Smartphone X,Electronics,East,1,698.88,254.98
+2026-02-09,Backpack,Accessories,North,3,188.45,108.17
+2026-02-10,USB-C Hub,Accessories,South,5,282.32,169.95
+2026-02-10,Backpack,Accessories,East,2,126.68,69.94
+2026-02-10,Mechanical Keyboard,Accessories,North,8,784.26,444.47
+2026-02-10,Office Chair,Furniture,West,8,1627.69,752.46
+2026-02-11,Smartphone X,Electronics,West,4,2897.34,1280.74
+2026-02-11,Desk Lamp,Furniture,East,8,424.36,226.34
+2026-02-11,Smartphone X,Electronics,North,6,4481.7,1932.32
+2026-02-11,Smartphone X,Electronics,East,7,5200.98,2245.85
+2026-02-12,Mechanical Keyboard,Accessories,South,2,189.18,96.47
+2026-02-12,Laptop Pro,Electronics,South,8,8650.05,2332.19
+2026-02-12,USB-C Hub,Accessories,West,3,153.65,90.95
+2026-02-12,Desk Lamp,Furniture,North,3,168.15,90.53
+2026-02-12,Desk Lamp,Furniture,South,7,376.25,197.38
+2026-02-12,Laptop Pro,Electronics,North,4,4335.57,1236.85
+2026-02-12,Monitor 24,Electronics,North,3,589.55,225.16
+2026-02-13,Mechanical Keyboard,Accessories,North,6,573.65,315.69
+2026-02-13,Wireless Headphones,Electronics,West,4,402.3,194.86
+2026-02-13,Mechanical Keyboard,Accessories,North,7,623.85,291.41
+2026-02-13,Standing Desk,Furniture,West,3,907.47,351.92
+2026-02-14,Desk Lamp,Furniture,North,5,281.97,162.28
+2026-02-14,Mechanical Keyboard,Accessories,North,4,378.75,206.4
+2026-02-15,Office Chair,Furniture,South,3,629.62,288.38
+2026-02-16,Desk Lamp,Furniture,East,4,230.74,134.14
+2026-02-16,Desk Lamp,Furniture,West,7,386.06,217.42
+2026-02-18,USB-C Hub,Accessories,South,8,397.47,231.92
+2026-02-18,Monitor 24,Electronics,West,6,1235.28,535.41
+2026-02-18,Office Chair,Furniture,South,3,584.05,249.47
+2026-02-19,Backpack,Accessories,North,4,245.84,138.27
+2026-02-19,Wireless Headphones,Electronics,West,4,412.62,193.29
+2026-02-20,Smartphone X,Electronics,East,5,3630.01,1560.69
+2026-02-20,Backpack,Accessories,South,7,402.81,196.51
+2026-02-20,Smartphone X,Electronics,South,7,4823.79,2026.6
+2026-02-20,Laptop Pro,Electronics,North,2,2441.23,911.81
+2026-02-21,Desk Lamp,Furniture,North,2,111.86,58.92
+2026-02-21,USB-C Hub,Accessories,East,8,416.39,244.66
+2026-02-21,Smartphone X,Electronics,South,3,2097.75,876.31
+2026-02-21,Wireless Headphones,Electronics,West,10,1069.96,547.86
+2026-02-22,Smartphone X,Electronics,East,4,2727.66,1118.95
+2026-02-23,Laptop Pro,Electronics,East,5,6165.47,2040.48
+2026-02-23,Standing Desk,Furniture,South,3,985.06,426.41
+2026-02-23,Smartphone X,Electronics,East,5,3536.49,1500.55
+2026-02-23,Wireless Headphones,Electronics,North,7,748.53,350.24
+2026-02-24,USB-C Hub,Accessories,North,7,350.37,197.94
+2026-02-24,Desk Lamp,Furniture,South,3,161.71,85.51
+2026-02-24,Wireless Headphones,Electronics,East,5,517.76,243.44
+2026-02-25,USB-C Hub,Accessories,South,5,248.74,135.33
+2026-02-25,Monitor 24,Electronics,North,5,1015.01,386.66
+2026-02-25,Backpack,Accessories,East,3,180.52,92.05
+2026-02-25,Smartphone X,Electronics,North,5,3350.04,1368.94
+2026-02-26,Smartphone X,Electronics,West,4,2976.21,1314.48
+2026-02-26,Monitor 24,Electronics,South,6,1200.09,509.36
+2026-02-26,USB-C Hub,Accessories,West,6,307.73,172.4
+2026-02-26,Monitor 24,Electronics,North,6,1182.64,463.23
+2026-02-26,Standing Desk,Furniture,South,2,681.65,321.32
+2026-02-26,Monitor 24,Electronics,North,3,613.96,275.07
+2026-02-26,Laptop Pro,Electronics,West,4,4763.91,1664.07
+2026-02-26,Desk Lamp,Furniture,North,4,210.19,104.48
+2026-02-27,Standing Desk,Furniture,North,7,2104.12,794.58
+2026-02-27,USB-C Hub,Accessories,South,6,327.8,194.9
+2026-02-27,Standing Desk,Furniture,East,6,2012.24,883.11
+2026-02-27,Standing Desk,Furniture,West,4,1340.43,627.18
+2026-02-28,Monitor 24,Electronics,North,3,651.15,283.97
+2026-03-01,USB-C Hub,Accessories,West,7,383.69,237.44
+2026-03-01,Monitor 24,Electronics,North,8,1732.31,792.99
+2026-03-01,Standing Desk,Furniture,East,4,1284.03,607.09
+2026-03-02,Wireless Headphones,Electronics,South,4,399.33,183.25
+2026-03-03,Wireless Headphones,Electronics,West,6,601.25,288.47
+2026-03-03,Desk Lamp,Furniture,South,5,298.42,178.33
+2026-03-03,Office Chair,Furniture,North,7,1464.31,713.38
+2026-03-03,Standing Desk,Furniture,South,2,688.49,338.66
+2026-03-04,Desk Lamp,Furniture,West,8,457.58,247.52
+2026-03-04,Mechanical Keyboard,Accessories,North,5,474.69,239.0
+2026-03-04,Smartphone X,Electronics,East,7,5146.91,2322.73
+2026-03-04,Standing Desk,Furniture,East,5,1534.36,651.83
+2026-03-04,Wireless Headphones,Electronics,South,3,313.56,146.47
+2026-03-04,Mechanical Keyboard,Accessories,North,2,184.75,92.04
+2026-03-05,Mechanical Keyboard,Accessories,South,7,648.11,337.61
+2026-03-05,Office Chair,Furniture,West,4,797.02,371.14
+2026-03-05,Laptop Pro,Electronics,West,1,1202.35,453.22
+2026-03-06,Mechanical Keyboard,Accessories,East,3,300.73,158.86
+2026-03-06,Backpack,Accessories,South,2,119.02,60.29
+2026-03-06,Desk Lamp,Furniture,West,4,226.2,126.88
+2026-03-06,Smartphone X,Electronics,West,4,3016.49,1372.5
+2026-03-06,Mechanical Keyboard,Accessories,North,5,475.13,249.84
+2026-03-06,USB-C Hub,Accessories,North,3,151.18,89.14
+2026-03-06,Monitor 24,Electronics,East,7,1385.84,533.89
+2026-03-07,Standing Desk,Furniture,West,6,1929.94,864.17
+2026-03-07,Desk Lamp,Furniture,East,3,171.66,98.38
+2026-03-07,USB-C Hub,Accessories,North,4,200.73,113.47
+2026-03-07,Backpack,Accessories,West,6,377.34,217.53
+2026-03-07,Backpack,Accessories,South,4,250.51,133.61
+2026-03-07,USB-C Hub,Accessories,North,3,152.86,86.47
+2026-03-07,Office Chair,Furniture,West,6,1179.23,518.44
+2026-03-07,Wireless Headphones,Electronics,North,5,558.82,281.3
+2026-03-08,Mechanical Keyboard,Accessories,North,7,666.61,345.5
+2026-03-08,Monitor 24,Electronics,West,3,656.72,307.49
+2026-03-09,Monitor 24,Electronics,North,9,1858.4,747.96
+2026-03-09,Wireless Headphones,Electronics,South,10,1093.79,527.31
+2026-03-09,Monitor 24,Electronics,East,4,894.52,414.64
+2026-03-09,Smartphone X,Electronics,West,7,5209.01,2147.75
+2026-03-10,USB-C Hub,Accessories,North,5,285.6,170.84
+2026-03-10,Mechanical Keyboard,Accessories,East,7,707.02,395.74
+2026-03-10,Wireless Headphones,Electronics,West,4,431.37,208.66
+2026-03-11,Monitor 24,Electronics,South,7,1528.67,734.12
+2026-03-11,Smartphone X,Electronics,West,7,5441.85,2628.51
+2026-03-11,Desk Lamp,Furniture,South,7,374.5,203.11
+2026-03-12,Mechanical Keyboard,Accessories,North,8,753.95,394.0
+2026-03-13,Monitor 24,Electronics,West,3,679.27,312.54
+2026-03-13,Laptop Pro,Electronics,South,4,4546.8,1441.49
+2026-03-13,Standing Desk,Furniture,West,6,1896.16,823.19
+2026-03-14,Mechanical Keyboard,Accessories,East,6,555.35,300.22
+2026-03-14,Desk Lamp,Furniture,North,1,58.87,34.08
+2026-03-14,Monitor 24,Electronics,North,3,595.0,249.88
+2026-03-14,Monitor 24,Electronics,East,2,397.92,151.37
+2026-03-15,Backpack,Accessories,West,6,382.9,218.24
+2026-03-15,Smartphone X,Electronics,South,4,2987.88,1223.93
+2026-03-15,Standing Desk,Furniture,South,4,1252.76,499.71
+2026-03-16,Standing Desk,Furniture,West,5,1526.64,593.95
+2026-03-16,Smartphone X,Electronics,East,5,3451.42,1346.82
+2026-03-17,Standing Desk,Furniture,West,5,1624.27,754.51
+2026-03-17,Mechanical Keyboard,Accessories,North,3,277.55,141.66
+2026-03-17,Laptop Pro,Electronics,West,8,9874.91,3993.74
+2026-03-18,Backpack,Accessories,East,4,230.93,117.51
+2026-03-18,Standing Desk,Furniture,South,6,2029.53,1012.83
+2026-03-18,Standing Desk,Furniture,South,9,2833.28,1194.9
+2026-03-18,Backpack,Accessories,West,5,296.47,148.49
+2026-03-19,Standing Desk,Furniture,West,5,1663.98,812.6
+2026-03-19,Standing Desk,Furniture,West,5,1660.48,767.99
+2026-03-19,Smartphone X,Electronics,South,2,1368.14,501.42
+2026-03-20,Backpack,Accessories,North,8,492.78,278.11
+2026-03-21,Laptop Pro,Electronics,North,3,3755.09,1526.57
+2026-03-21,Desk Lamp,Furniture,West,4,236.96,136.75
+2026-03-21,USB-C Hub,Accessories,South,10,571.25,346.87
+2026-03-22,USB-C Hub,Accessories,West,8,438.7,254.35
+2026-03-22,Desk Lamp,Furniture,North,4,214.2,114.45
+2026-03-23,Smartphone X,Electronics,South,4,2883.09,1224.29
+2026-03-24,Backpack,Accessories,South,5,309.98,173.88
+2026-03-25,Monitor 24,Electronics,West,10,2196.47,1039.28
+2026-03-25,Smartphone X,Electronics,East,7,4830.87,1722.85
+2026-03-25,Standing Desk,Furniture,West,4,1323.27,636.06
+2026-03-25,Laptop Pro,Electronics,South,4,4460.92,1363.82
+2026-03-25,Wireless Headphones,Electronics,South,2,215.67,108.78
+2026-03-26,Desk Lamp,Furniture,North,6,347.04,195.85
+2026-03-26,Backpack,Accessories,North,6,386.63,224.29
+2026-03-26,Smartphone X,Electronics,East,4,2753.97,1173.33
+2026-03-26,Standing Desk,Furniture,West,8,2419.74,944.24
+2026-03-27,Monitor 24,Electronics,West,4,832.01,361.93
+2026-03-27,Desk Lamp,Furniture,East,7,391.76,213.52
+2026-03-27,Office Chair,Furniture,North,7,1437.67,631.63
+2026-03-28,Standing Desk,Furniture,East,4,1250.55,568.21
+2026-03-28,Office Chair,Furniture,South,2,400.11,184.48
+2026-03-28,Laptop Pro,Electronics,East,8,8782.57,2256.37
+2026-03-28,Monitor 24,Electronics,North,7,1586.42,749.8
+2026-03-29,Monitor 24,Electronics,East,7,1549.47,747.12
+2026-03-29,Desk Lamp,Furniture,South,5,273.55,149.16
+2026-03-29,Smartphone X,Electronics,North,2,1507.13,688.0
+2026-03-29,Laptop Pro,Electronics,East,3,3595.72,1365.84
+2026-03-29,Standing Desk,Furniture,North,6,1818.59,702.73
+2026-03-30,USB-C Hub,Accessories,South,5,256.15,148.22
+2026-03-30,Wireless Headphones,Electronics,North,4,426.98,195.77
+2026-03-30,Office Chair,Furniture,North,4,758.69,303.92
+2026-03-30,Mechanical Keyboard,Accessories,North,5,468.09,243.38
+2026-03-31,USB-C Hub,Accessories,East,6,317.33,183.48
+2026-03-31,Smartphone X,Electronics,East,4,3006.73,1373.48
+2026-04-01,Laptop Pro,Electronics,South,4,4715.32,1611.14
+2026-04-01,USB-C Hub,Accessories,South,3,149.95,82.69
+2026-04-01,Smartphone X,Electronics,West,5,3751.37,1590.82
+2026-04-02,Desk Lamp,Furniture,East,5,289.57,163.02
+2026-04-02,Mechanical Keyboard,Accessories,South,5,444.14,226.03
+2026-04-02,Laptop Pro,Electronics,West,3,3603.6,1162.55
+2026-04-02,Wireless Headphones,Electronics,South,7,749.33,365.09
+2026-04-03,Desk Lamp,Furniture,North,5,266.51,146.44
+2026-04-03,Laptop Pro,Electronics,East,6,6821.56,2296.92
+2026-04-03,Desk Lamp,Furniture,South,9,498.35,272.37
+2026-04-03,Wireless Headphones,Electronics,East,6,603.22,276.02
+2026-04-03,Standing Desk,Furniture,South,5,1697.18,796.56
+2026-04-03,USB-C Hub,Accessories,North,4,216.92,126.31
+2026-04-03,Backpack,Accessories,South,6,381.03,208.63
+2026-04-04,Desk Lamp,Furniture,North,6,323.72,180.28
+2026-04-05,USB-C Hub,Accessories,East,6,338.46,212.72
+2026-04-05,Wireless Headphones,Electronics,West,7,700.23,316.57
+2026-04-05,Wireless Headphones,Electronics,South,5,535.08,252.35
+2026-04-06,Backpack,Accessories,West,6,382.58,220.95
+2026-04-07,Mechanical Keyboard,Accessories,East,6,578.92,304.19
+2026-04-07,Office Chair,Furniture,West,5,1041.73,486.52
+2026-04-07,Mechanical Keyboard,Accessories,West,10,891.78,432.18
+2026-04-07,Desk Lamp,Furniture,North,5,283.78,152.98
+2026-04-08,Laptop Pro,Electronics,East,5,5548.22,1505.87
+2026-04-08,USB-C Hub,Accessories,North,8,442.63,260.44
+2026-04-08,Backpack,Accessories,West,8,499.58,278.15
+2026-04-08,Standing Desk,Furniture,South,6,1938.83,825.34
+2026-04-08,Smartphone X,Electronics,North,5,3656.76,1440.61
+2026-04-09,Standing Desk,Furniture,South,5,1639.42,746.47
+2026-04-10,Office Chair,Furniture,East,9,1828.13,881.61
+2026-04-10,Smartphone X,Electronics,South,5,3389.25,1359.22
+2026-04-10,Backpack,Accessories,South,3,171.58,86.84
+2026-04-11,Monitor 24,Electronics,North,4,871.16,418.66
+2026-04-11,Standing Desk,Furniture,North,6,2008.6,929.43
+2026-04-12,Wireless Headphones,Electronics,North,9,963.04,461.72
+2026-04-13,Standing Desk,Furniture,North,7,2177.26,979.79
+2026-04-13,Standing Desk,Furniture,West,2,681.46,318.19
+2026-04-13,Standing Desk,Furniture,South,9,2785.35,1244.56
+2026-04-14,Mechanical Keyboard,Accessories,South,5,460.37,247.56
+2026-04-15,Mechanical Keyboard,Accessories,West,10,990.73,528.54
+2026-04-16,Backpack,Accessories,West,4,242.32,131.21
+2026-04-16,Monitor 24,Electronics,West,3,657.59,298.48
+2026-04-16,Wireless Headphones,Electronics,South,7,688.7,320.97
+2026-04-16,Wireless Headphones,Electronics,South,7,755.63,363.97
+2026-04-16,Smartphone X,Electronics,West,3,2269.51,989.83
+2026-04-17,Monitor 24,Electronics,North,2,410.36,164.46
+2026-04-18,Office Chair,Furniture,East,5,963.57,381.25
+2026-04-18,Monitor 24,Electronics,West,5,1078.36,442.91
+2026-04-18,Smartphone X,Electronics,North,6,4564.22,2190.02
+2026-04-18,Office Chair,Furniture,South,3,588.92,248.1
+2026-04-19,Backpack,Accessories,West,5,292.78,158.07
+2026-04-20,Wireless Headphones,Electronics,West,2,205.9,99.14
+2026-04-20,Laptop Pro,Electronics,South,3,3563.42,1325.64
+2026-04-20,Laptop Pro,Electronics,West,3,3451.65,1160.52
+2026-04-20,Wireless Headphones,Electronics,North,4,445.08,228.01
+2026-04-20,Office Chair,Furniture,West,4,759.97,318.34
+2026-04-21,Wireless Headphones,Electronics,West,4,409.34,199.63
+2026-04-21,Mechanical Keyboard,Accessories,South,6,528.48,270.25
+2026-04-21,Monitor 24,Electronics,South,1,200.44,75.96
+2026-04-22,Desk Lamp,Furniture,East,7,379.25,213.69
+2026-04-22,Backpack,Accessories,South,5,286.74,151.1
+2026-04-22,Monitor 24,Electronics,North,4,861.94,382.17
+2026-04-23,Backpack,Accessories,East,4,231.23,121.98
+2026-04-23,Monitor 24,Electronics,South,4,892.94,397.91
+2026-04-23,Desk Lamp,Furniture,South,8,418.43,207.57
+2026-04-23,Smartphone X,Electronics,South,4,2989.15,1305.07
+2026-04-24,Monitor 24,Electronics,West,3,587.39,226.9
+2026-04-24,USB-C Hub,Accessories,South,5,256.27,146.24
+2026-04-24,Mechanical Keyboard,Accessories,West,3,274.72,133.73
+2026-04-25,Office Chair,Furniture,South,2,421.49,208.17
+2026-04-25,Smartphone X,Electronics,South,8,5419.83,1934.45
+2026-04-26,Desk Lamp,Furniture,North,4,209.3,110.74
+2026-04-26,Wireless Headphones,Electronics,South,1,104.86,49.05
+2026-04-26,Office Chair,Furniture,East,4,825.42,385.6
+2026-04-26,Office Chair,Furniture,South,8,1565.1,720.9
+2026-04-27,Mechanical Keyboard,Accessories,South,7,623.08,304.72
+2026-04-28,Standing Desk,Furniture,North,5,1502.45,607.98
+2026-04-28,Laptop Pro,Electronics,West,5,5629.88,1550.23
+2026-04-28,Smartphone X,Electronics,East,8,6068.99,2627.12
+2026-04-29,Standing Desk,Furniture,West,6,1926.02,838.97
+2026-04-29,Desk Lamp,Furniture,West,8,465.56,258.08
+2026-04-30,Desk Lamp,Furniture,North,4,214.34,117.44
+2026-04-30,Standing Desk,Furniture,West,5,1498.64,643.05
+2026-04-30,Wireless Headphones,Electronics,South,7,715.74,330.03
+2026-05-01,Laptop Pro,Electronics,East,5,5579.98,1777.1
+2026-05-01,Laptop Pro,Electronics,West,6,6460.1,1578.11
+2026-05-01,Monitor 24,Electronics,North,6,1137.2,431.33
+2026-05-01,Backpack,Accessories,East,9,511.6,255.22
+2026-05-02,Backpack,Accessories,East,5,288.72,152.35
+2026-05-03,Mechanical Keyboard,Accessories,North,5,428.03,207.46
+2026-05-03,Laptop Pro,Electronics,North,5,5232.41,1383.3
+2026-05-03,Laptop Pro,Electronics,West,4,4666.14,1395.39
+2026-05-04,USB-C Hub,Accessories,South,5,238.12,126.31
+2026-05-04,Office Chair,Furniture,South,6,1221.48,575.73
+2026-05-05,Mechanical Keyboard,Accessories,East,4,383.31,193.18
+2026-05-06,Smartphone X,Electronics,West,3,2111.04,866.49
+2026-05-06,Backpack,Accessories,South,7,422.79,229.16
+2026-05-06,Mechanical Keyboard,Accessories,West,9,854.78,469.34
+2026-05-07,USB-C Hub,Accessories,South,6,322.09,188.1
+2026-05-07,Backpack,Accessories,South,3,171.09,87.69
+2026-05-09,Office Chair,Furniture,South,6,1152.33,520.31
+2026-05-09,Mechanical Keyboard,Accessories,North,4,348.26,164.13
+2026-05-09,Mechanical Keyboard,Accessories,East,2,174.82,89.59
+2026-05-10,USB-C Hub,Accessories,South,10,504.51,271.69
+2026-05-10,Smartphone X,Electronics,South,4,2792.65,1080.76
+2026-05-10,USB-C Hub,Accessories,South,6,315.64,189.18
+2026-05-10,Smartphone X,Electronics,South,3,2133.49,820.73
+2026-05-11,Laptop Pro,Electronics,North,4,4666.15,1494.64
+2026-05-12,Standing Desk,Furniture,North,4,1187.08,477.96
+2026-05-12,Office Chair,Furniture,West,4,728.66,269.83
+2026-05-12,Mechanical Keyboard,Accessories,North,4,347.12,166.52
+2026-05-14,Standing Desk,Furniture,East,4,1277.08,533.59
+2026-05-14,Desk Lamp,Furniture,East,6,301.04,145.83
+2026-05-14,Desk Lamp,Furniture,West,4,221.38,117.05
+2026-05-15,Backpack,Accessories,West,3,177.3,94.01
+2026-05-15,Laptop Pro,Electronics,South,5,5221.53,1107.2
+2026-05-16,Monitor 24,Electronics,East,5,994.65,384.95
+2026-05-16,Wireless Headphones,Electronics,South,5,523.59,246.78
+2026-05-16,Monitor 24,Electronics,East,5,937.7,366.87
+2026-05-16,Desk Lamp,Furniture,North,4,213.23,111.56
+2026-05-16,Smartphone X,Electronics,West,4,2757.03,1147.23
+2026-05-16,Monitor 24,Electronics,South,4,857.96,370.95
+2026-05-17,Office Chair,Furniture,South,6,1073.85,403.93
+2026-05-17,USB-C Hub,Accessories,North,4,204.71,120.63
+2026-05-17,Backpack,Accessories,West,4,219.02,110.18
+2026-05-17,Smartphone X,Electronics,North,1,710.04,302.98
+2026-05-19,Laptop Pro,Electronics,North,4,4629.45,1645.49
+2026-05-19,Backpack,Accessories,South,4,225.89,107.65
+2026-05-20,Backpack,Accessories,North,4,220.65,115.08
+2026-05-20,Office Chair,Furniture,North,5,941.85,419.13
+2026-05-21,Backpack,Accessories,South,5,276.1,133.64
+2026-05-21,Laptop Pro,Electronics,East,4,4724.89,1578.03
+2026-05-22,Smartphone X,Electronics,North,3,2073.88,868.98
+2026-05-22,Laptop Pro,Electronics,North,7,8308.86,2700.7
+2026-05-23,USB-C Hub,Accessories,West,4,194.75,110.52
+2026-05-23,Office Chair,Furniture,West,7,1410.75,636.43
+2026-05-23,Monitor 24,Electronics,West,4,792.54,332.9
+2026-05-23,Backpack,Accessories,East,5,288.72,149.46
+2026-05-23,Wireless Headphones,Electronics,South,5,469.8,178.93
+2026-05-24,USB-C Hub,Accessories,West,6,293.93,160.0
+2026-05-24,USB-C Hub,Accessories,North,2,95.41,52.36
+2026-05-24,Desk Lamp,Furniture,East,1,49.43,23.59
+2026-05-25,Desk Lamp,Furniture,East,4,210.48,108.27
+2026-05-25,Backpack,Accessories,North,6,360.21,192.18
+2026-05-25,USB-C Hub,Accessories,North,5,250.39,140.1
+2026-05-26,Laptop Pro,Electronics,North,5,5907.59,2209.94
+2026-05-26,Mechanical Keyboard,Accessories,South,5,429.17,198.16
+2026-05-26,Monitor 24,Electronics,East,7,1502.97,699.37
+2026-05-26,Laptop Pro,Electronics,South,4,4523.69,1257.58
+2026-05-27,Office Chair,Furniture,West,8,1498.57,644.6
+2026-05-27,Smartphone X,Electronics,West,7,4494.8,1650.18
+2026-05-27,Wireless Headphones,Electronics,South,7,656.42,249.19
+2026-05-28,Wireless Headphones,Electronics,East,5,496.47,213.76
+2026-05-28,Monitor 24,Electronics,North,6,1276.55,530.6
+2026-05-28,Mechanical Keyboard,Accessories,North,6,503.43,241.77
+2026-05-29,Smartphone X,Electronics,South,6,4132.65,1620.35
+2026-05-29,Office Chair,Furniture,East,5,922.64,360.69
+2026-05-30,Desk Lamp,Furniture,North,5,256.19,123.78
+2026-05-31,Laptop Pro,Electronics,North,5,5235.16,1286.42
+2026-05-31,Standing Desk,Furniture,North,7,2017.66,712.41
+2026-05-31,USB-C Hub,Accessories,South,5,264.01,156.34
+2026-06-01,Smartphone X,Electronics,North,6,4134.65,1636.37
+2026-06-02,Laptop Pro,Electronics,South,4,4151.39,1197.92
+2026-06-02,Backpack,Accessories,North,6,316.95,147.17
+2026-06-02,Backpack,Accessories,East,3,155.84,68.15
+2026-06-02,Laptop Pro,Electronics,North,3,3165.26,686.67
+2026-06-03,Monitor 24,Electronics,East,5,930.33,345.63
+2026-06-03,Mechanical Keyboard,Accessories,West,4,353.76,178.49
+2026-06-03,Mechanical Keyboard,Accessories,South,4,345.44,174.19
+2026-06-03,Monitor 24,Electronics,West,4,709.0,200.54
+2026-06-04,Monitor 24,Electronics,North,8,1539.29,556.18
+2026-06-04,Backpack,Accessories,East,4,224.77,113.6
+2026-06-05,Mechanical Keyboard,Accessories,West,3,240.51,110.52
+2026-06-05,Desk Lamp,Furniture,North,4,213.02,110.71
+2026-06-05,Monitor 24,Electronics,East,6,1087.24,342.75
+2026-06-05,Smartphone X,Electronics,South,4,2738.11,1063.64
+2026-06-05,USB-C Hub,Accessories,West,5,246.02,135.6
+2026-06-05,Laptop Pro,Electronics,West,4,4033.37,842.65
+2026-06-06,Laptop Pro,Electronics,West,4,4446.13,1494.48
+2026-06-06,Desk Lamp,Furniture,East,5,252.72,132.82
+2026-06-07,Mechanical Keyboard,Accessories,West,3,242.37,115.13
+2026-06-08,Backpack,Accessories,North,3,155.57,70.52
+2026-06-08,Wireless Headphones,Electronics,North,4,396.08,177.27
+2026-06-08,Mechanical Keyboard,Accessories,North,8,645.31,289.25
+2026-06-08,Backpack,Accessories,West,4,230.31,122.94
+2026-06-09,Monitor 24,Electronics,North,6,1184.23,497.36
+2026-06-10,USB-C Hub,Accessories,North,6,289.01,162.59
+2026-06-10,Monitor 24,Electronics,West,4,721.73,236.89
+2026-06-10,Wireless Headphones,Electronics,East,6,538.81,228.36
+2026-06-10,Wireless Headphones,Electronics,East,6,574.43,232.46
+2026-06-10,Monitor 24,Electronics,East,8,1515.59,521.21
+2026-06-11,Wireless Headphones,Electronics,North,4,396.8,185.34
+2026-06-11,Backpack,Accessories,South,5,281.83,143.58
+2026-06-11,Backpack,Accessories,North,6,320.35,159.93
+2026-06-13,Laptop Pro,Electronics,East,4,4329.97,1375.14
+2026-06-13,Backpack,Accessories,South,7,408.75,214.44
+2026-06-13,Standing Desk,Furniture,East,6,1669.73,539.75
+2026-06-13,USB-C Hub,Accessories,North,4,189.48,102.5
+2026-06-13,Mechanical Keyboard,Accessories,South,3,254.76,123.97
+2026-06-14,Wireless Headphones,Electronics,East,3,290.63,121.18
+2026-06-14,Laptop Pro,Electronics,South,3,3134.05,853.18
+2026-06-15,Wireless Headphones,Electronics,South,3,268.21,99.33
+2026-06-15,Wireless Headphones,Electronics,South,4,401.67,186.65
+2026-06-15,Office Chair,Furniture,West,3,547.29,205.72
+2026-06-16,Mechanical Keyboard,Accessories,West,6,512.19,226.75
+2026-06-16,Monitor 24,Electronics,North,6,1148.81,417.23
+2026-06-16,Monitor 24,Electronics,North,2,365.5,115.63
+2026-06-16,Backpack,Accessories,South,8,467.36,249.41
+2026-06-16,Smartphone X,Electronics,East,2,1330.7,514.64
+2026-06-17,Standing Desk,Furniture,South,8,2266.12,870.32
+2026-06-17,Mechanical Keyboard,Accessories,East,3,244.22,104.92
+2026-06-17,USB-C Hub,Accessories,North,6,272.18,141.17
+2026-06-18,Monitor 24,Electronics,South,4,784.9,286.04
+2026-06-18,Smartphone X,Electronics,South,3,1820.85,552.78
+2026-06-19,Wireless Headphones,Electronics,West,5,464.3,203.65
+2026-06-19,Smartphone X,Electronics,South,3,1974.72,764.66
+2026-06-19,Backpack,Accessories,West,5,260.8,126.46
+2026-06-19,Laptop Pro,Electronics,South,3,2941.2,532.84
+2026-06-20,Monitor 24,Electronics,West,6,1172.52,410.17
+2026-06-20,Monitor 24,Electronics,East,3,582.81,235.84
+2026-06-20,Mechanical Keyboard,Accessories,North,5,439.75,218.67
+2026-06-20,Smartphone X,Electronics,East,2,1242.4,354.02
+2026-06-21,Mechanical Keyboard,Accessories,West,3,258.4,115.56
+2026-06-21,Office Chair,Furniture,North,6,1108.86,431.79
+2026-06-21,Standing Desk,Furniture,East,6,1752.19,689.72
+2026-06-21,Laptop Pro,Electronics,North,5,5045.1,1206.34
+2026-06-21,Smartphone X,Electronics,West,6,4153.54,1749.01
+2026-06-22,USB-C Hub,Accessories,North,3,139.04,71.47
+2026-06-22,Wireless Headphones,Electronics,East,4,363.44,134.19
+2026-06-23,Office Chair,Furniture,South,2,353.19,120.65
+2026-06-23,USB-C Hub,Accessories,North,6,291.13,166.26
+2026-06-23,Mechanical Keyboard,Accessories,South,4,331.26,158.24
+2026-06-23,Monitor 24,Electronics,West,4,731.16,267.87
+2026-06-24,Desk Lamp,Furniture,West,6,297.11,145.34
+2026-06-24,Mechanical Keyboard,Accessories,South,6,492.9,209.55
+2026-06-24,Office Chair,Furniture,South,7,1295.91,496.34
+2026-06-25,Smartphone X,Electronics,East,2,1295.59,415.75
+2026-06-25,USB-C Hub,Accessories,West,3,142.31,74.92
+2026-06-25,Wireless Headphones,Electronics,West,2,199.2,95.38
+2026-06-25,Smartphone X,Electronics,South,6,3985.3,1606.17
+2026-06-25,Laptop Pro,Electronics,West,3,3082.97,615.97
+2026-06-26,Standing Desk,Furniture,North,7,2045.81,847.77
+2026-06-26,Laptop Pro,Electronics,South,5,5254.68,1172.73
+2026-06-28,Monitor 24,Electronics,East,3,544.49,175.16
+2026-06-28,Wireless Headphones,Electronics,East,5,478.58,203.82
+2026-06-28,Desk Lamp,Furniture,North,4,212.82,115.34
+2026-06-28,Smartphone X,Electronics,East,3,1829.32,501.39
+2026-06-28,Backpack,Accessories,North,3,163.96,78.77
+2026-06-29,Mechanical Keyboard,Accessories,North,5,397.46,171.01
+2026-06-29,Wireless Headphones,Electronics,West,6,540.12,208.01
+2026-06-30,Standing Desk,Furniture,West,6,1837.04,789.02
+2026-06-30,Office Chair,Furniture,West,7,1203.36,441.31
+2026-06-30,Monitor 24,Electronics,South,5,997.21,401.3
+2026-06-30,Desk Lamp,Furniture,North,4,206.2,107.66
+2026-06-30,Monitor 24,Electronics,South,5,901.61,277.56
